@@ -1,0 +1,5 @@
+bits,bytes_total,bytes_per_update_2ch,clip_U,clip_Y,included,claim_limit
+unquantized(float64),32744,2.0,0.0,0.0,codes only (true bit packing); NO timestamp/mask/header,"theoretical payload, no physical link measured"
+12,49116,3.0,0.0,0.0,codes only (true bit packing); NO timestamp/mask/header,"theoretical payload, no physical link measured"
+8,32744,2.0,0.0,0.0,codes only (true bit packing); NO timestamp/mask/header,"theoretical payload, no physical link measured"
+4,16372,1.0,0.0,0.0,codes only (true bit packing); NO timestamp/mask/header,"theoretical payload, no physical link measured"

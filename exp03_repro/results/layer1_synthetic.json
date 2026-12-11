@@ -1,0 +1,56 @@
+{
+ "N039": {
+  "task": "narma",
+  "params": {
+   "order": 20,
+   "locked_holdout": true
+  },
+  "baseline_kind": "degree_strength_block_random",
+  "n_seeds": 50,
+  "seed_range": [
+   50000,
+   50049
+  ],
+  "benefit_delta_mean_recomputed": 0.005562697295381041,
+  "benefit_delta_mean_stored": 0.005562697295381041,
+  "benefit_delta_mean_match": true,
+  "benefit_delta_ci95_recomputed": [
+   0.0037040062704772336,
+   0.00807420877917519
+  ],
+  "frac_seeds_positive": 0.96,
+  "baseline_metric_mean": 0.6191343257787758,
+  "malecns_metric_mean": 0.6135716284833947,
+  "rel_mean_of_per_seed_pct": 0.8886924032682644,
+  "rel_two_group_means_pct": 0.8984637200310354,
+  "practical_margin_abs_nrmse": 0.01,
+  "point_estimate_exceeds_margin": false
+ },
+ "N040": {
+  "task": "mackey_glass",
+  "params": {
+   "horizon": 10,
+   "locked_holdout": true
+  },
+  "baseline_kind": "degree_strength_block_random",
+  "n_seeds": 50,
+  "seed_range": [
+   50000,
+   50049
+  ],
+  "benefit_delta_mean_recomputed": 0.010660747140870841,
+  "benefit_delta_mean_stored": 0.010660747140870841,
+  "benefit_delta_mean_match": true,
+  "benefit_delta_ci95_recomputed": [
+   0.00886283274883211,
+   0.012546831892570626
+  ],
+  "frac_seeds_positive": 0.98,
+  "baseline_metric_mean": 0.05494388864394849,
+  "malecns_metric_mean": 0.04428314150307764,
+  "rel_mean_of_per_seed_pct": 18.57016029149022,
+  "rel_two_group_means_pct": 19.402971657058025,
+  "practical_margin_abs_nrmse": 0.01,
+  "point_estimate_exceeds_margin": true
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "package": "silverbox_memory_paired_d",
+ "version": "v5 (manuscript integration)",
+ "date": "2026-11-04",
+ "files": [
+  {
+   "path": "CONFIG_D_CODE_WALKTHROUGH.docx",
+   "sha256": "e4edc190bc6dfe7cd4d0f0063725ee19ceb3390c5120a28ce726777880cc85bc",
+   "size_bytes": 41771
+  },
+  {
+   "path": "CONFIG_D_LOCK.md",
+   "sha256": "bd1c2d346c33906be066667883d3e35360a09d492a023c1dd37c961a3e71dd04",
+   "size_bytes": 4907
+  },
+  {
+   "path": "FULL_CODE_WALKTHROUGH.docx",
+   "sha256": "a14f57de64322b4dea84b62a045e8159d2651e5b4b39bce6e5d739e136c68d76",
+   "size_bytes": 44937
+  },
+  {
+   "path": "ONE_PAGE_DECISION.md",
+   "sha256": "116d7c132a1cbfd0c40203fd16c9869c19418656cf34b4f6f5549fddcad2b0e6",
+   "size_bytes": 5276
+  },
+  {
+   "path": "PAPER_RESULTS_LIMITATIONS.md",
+   "sha256": "dd23d1ab7f11b93fe1bd0af5809318675cac7ef1dd595a5ac8249ca2f943675e",
+   "size_bytes": 3978
+  },
+  {
+   "path": "make_docx.py",
+   "sha256": "859bd41e7497a59fce7bce9cc4e4318a41d7ac11ae4f663a65a4072dc61076ba",
+   "size_bytes": 11645
+  },
+  {
+   "path": "make_full_walkthrough.py",
+   "sha256": "17bffab0a5c96110a8ab60ffcb23387befc5d12e597d0a7f667f300c8fdcfac2",
+   "size_bytes": 20219
+  },
+  {
+   "path": "manuscript_v5/CLAIMS_CHANGED.md",
+   "sha256": "6bada5f2415e40938f5911c1a0f2443161c9f3bc8fe93706c9beaa6a8684034a",
+   "size_bytes": 6431
+  },
+  {
+   "path": "manuscript_v5/MANUSCRIPT_v4_base.md",
+   "sha256": "dc78e40bdec60dcc33d0a6e239b95784ad5d445b69d1b98d2fd8ca4a63576ab4",
+   "size_bytes": 46222
+  },
+  {
+   "path": "manuscript_v5/MANUSCRIPT_v5.md",
+   "sha256": "b6d41f12202c906b320003d7831a327df6a9c307a5a91b106c881b3cb8a5b18d",
+   "size_bytes": 52030
+  },
+  {
+   "path": "manuscript_v5/diff_v4_to_v5.txt",
+   "sha256": "eee730c06db97c93b0da7cb9fa0b20a998cd492f65f3e8777daf48513fc3628e",
+   "size_bytes": 40899
+  },
+  {
+   "path": "results/CONFIG_C_D_COMPARISON.csv",
+   "sha256": "4725581e1626237ac0f8135b23c7b0ba20f5d55a336354a92e3623ac5eed1ab9",
+   "size_bytes": 643
+  },
+  {
+   "path": "results/CONFIG_D_RESULTS.json",
+   "sha256": "46b77a7b5179e3b8a4c0db9a31f1550f183b58de3ef1cead2bf62cb34506cd1b",
+   "size_bytes": 2025980
+  },
+  {
+   "path": "results/H1_BY_SEED_GRAPH_LAG.csv",
+   "sha256": "c26bb6fcb959da881b545ed9cca98ba2b4a34f6fe323d58f453aa63bf6fb0095",
+   "size_bytes": 619589
+  },
+  {
+   "path": "results/H2_BY_SEED_GRAPH.csv",
+   "sha256": "cd58855242b41e25434007d5ef77bb9518420f1255a884aeace55e87de8e8441",
+   "size_bytes": 4202
+  },
+  {
+   "path": "results/H3_BY_SEED_GRAPH.csv",
+   "sha256": "f9f73dbcfc4ca68a6c7d664787e79dee736b5c01c2e55002a046a5fbb43a9afa",
+   "size_bytes": 4202
+  },
+  {
+   "path": "results/PAIRED_TABLE_C_D.csv",
+   "sha256": "344d1ef1e88ca3a607ff2b9a75b8581250a702d64cf8426db1664d415ab7eed8",
+   "size_bytes": 581
+  },
+  {
+   "path": "results/VERIFICATION.json",
+   "sha256": "8f20a8efb6ef9cdb2d5558eba584fae80f7e2ff3ed7aab40cd19549d04c5ef94",
+   "size_bytes": 545
+  },
+  {
+   "path": "results/config_d_checkpoint.json",
+   "sha256": "533690f16e8b9139ece1a92c50fb9e9708abd4e748886095b8572ba9cffbf8c8",
+   "size_bytes": 2026281
+  },
+  {
+   "path": "results/winb_seed0.npz",
+   "sha256": "3f439ad07c3212d893c68e24ec7be64c9b230889111680ca1bdff7ab46ef08fe",
+   "size_bytes": 33262
+  },
+  {
+   "path": "results/winb_seed1.npz",
+   "sha256": "d6f695bc8ae6b0e95d580ffe802d62498bcfa58f00f000efd1ab1988dc1f6d56",
+   "size_bytes": 33262
+  },
+  {
+   "path": "results/winb_seed2.npz",
+   "sha256": "201b72e67b9c9297af45592326a8a697067bdc2870ed0ec460cb092db21d7d64",
+   "size_bytes": 33262
+  },
+  {
+   "path": "results/winb_seed3.npz",
+   "sha256": "3e46bcabc7b43c20afc8993eaada23ca3323a1964ab328d0f010086ef673b757",
+   "size_bytes": 33262
+  },
+  {
+   "path": "results/winb_seed4.npz",
+   "sha256": "4228ac3e044c8da1da51be53537294d6342aa68abcc8708c513d4a5af670ea3a",
+   "size_bytes": 33262
+  },
+  {
+   "path": "results/winb_seed5.npz",
+   "sha256": "269bff76a16e119568a93811b363f5f11d884b7dd8ed353d24e6b4e486633a2e",
+   "size_bytes": 33262
+  },
+  {
+   "path": "results/winb_seed6.npz",
+   "sha256": "981bfadead8d5d41d33b84be6220b0eaf6b0dc6dbc59ca35464deac6194061ff",
+   "size_bytes": 33262
+  },
+  {
+   "path": "results/winb_seed7.npz",
+   "sha256": "99272c8a8620bcf72ff8a4946c9c5dab252ff1369b7ae5697ada8b7f0ea9b26f",
+   "size_bytes": 33262
+  },
+  {
+   "path": "results/winb_seed8.npz",
+   "sha256": "0e301d8211979cd4c02fa1dba4e5d4fe30829c67a54d6a43be3d62b0c05b0de5",
+   "size_bytes": 33262
+  },
+  {
+   "path": "results/winb_seed9.npz",
+   "sha256": "2f9f802f7babb856dd05ce6f0c26916199869285015301327dec3cc90e082e98",
+   "size_bytes": 33262
+  },
+  {
+   "path": "src/run_config_d.py",
+   "sha256": "78ba4a5bb6e4c6e6a47f402d6295c74d4d19dddd5b41f521f168fb23cbdde265",
+   "size_bytes": 11708
+  }
+ ],
+ "referenced": {
+  "manuscript_v4_base": {
+   "path": "/home/user/exp03_repro/manuscript_v4",
+   "zip": "/home/user/exp03_repro/manuscript_v4.zip",
+   "sha256": "da01c20523648d8ed040ebdf84b96a587cd0605fbab9a60753d0309eb5ba9571"
+  },
+  "config_d_results": {
+   "path": "/home/user/silverbox_memory_paired_d/results/",
+   "checkpoint": "/home/user/silverbox_memory_paired_d/results/config_d_checkpoint.json",
+   "sha256": "533690f16e8b9139ece1a92c50fb9e9708abd4e748886095b8572ba9cffbf8c8"
+  },
+  "config_c_package": {
+   "path": "/home/user/silverbox_memory_followup",
+   "zip": "/home/user/silverbox_memory_followup/silverbox_memory_followup.zip",
+   "sha256": "f7e5e1fa6ec17822e0003cce3e3ce489b6329278f4503f5398b69fe20f8ed1b8"
+  }
+ }
+}

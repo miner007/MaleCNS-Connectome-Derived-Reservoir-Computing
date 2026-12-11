@@ -1,0 +1,143 @@
+{
+  "protocol_id": "Exp03m-LOCK-v1",
+  "locked_before_formal_evaluation": true,
+  "note": "Execution-time lock saved BEFORE any formal evaluation result was produced or viewed. This is NOT an externally timestamped preregistration. The dataset was previously used in Exp03k (v1/v2/v3) where MaleCNS outcomes were viewed; this round is therefore an EX POST FACTO exploratory extension and must NOT be claimed as independent external confirmation.",
+  "research_question": "Under identical prediction requirements, does MaleCNS2048 tolerate lower-precision (quantized) multi-sensor inputs better than a practical baseline, random ESN, and matched surrogates — i.e. does it allow less input data payload for the same accuracy?",
+  "manipulated_factor": "input quantization bits only: unquantized (reference), 12, 8 (PRIMARY), 4. Model weights, reservoir state math, and readout stay FP64 unchanged. No async updates, packet loss, sync correction, FOA, LSM, pruning, or new hardware in this round.",
+  "design_type": "deployed-model input-precision tolerance: models are trained on UNQUANTIZED train data, settings fixed on validation, and ONLY the evaluation input bit depth varies. This is NOT retraining-per-bit optimum. The two conclusions must not be conflated.",
+
+  "dataset": {
+    "name": "Silverbox SNLS 80mV",
+    "source": "Gustafsson et al. 2013, Uppsala (technical note 2013-006-nc); local copy from Exp03k (data/silverbox_snls.npz, extracted from Exp03k_Silverbox_SystemID_Pilot.zip)",
+    "file_sha256": "dadc6775c925440c75496e9009ae75aa1753c1be3b179dead108cd1c921c25f9",
+    "sampling_rate_hz": 610.35,
+    "sampling_rate_source": "official Python dataloader (GerbenBeintema/nonlinear_benchmarks, benchmarks.py line 236: sampling_time=1/610.35) and official MATLAB (identify_Silverbox_LSdSVF_OE_ode2_Y3.m line 33: fs_raw=610.35)",
+    "n_samples": 131072,
+    "duration_s": 214.7489,
+    "channels": [
+      {"key": "U", "physical": "input probe V1 voltage", "unit": "V"},
+      {"key": "Y", "physical": "output probe V2 voltage", "unit": "V"}
+    ],
+    "timestamps": "uniform equidistant sampling, no timestamp column, no gaps",
+    "selection_rationale": "single device, two physically related channels (input probe + output probe), verifiable source/units, sufficient length, clear continuous prediction target, reusable Exp03k code. NOT selected by MaleCNS evaluation performance.",
+    "candidate_2_checked": "MetroPT-3 (AirCompressor) 10s multichannel (SHA256 f217e00d3673111bcced1f0619c8154d1270c490535574c6b45795f8eee78a50): physically related channels exist (Reservoirs==TP3, Oil_temp/Motor_current correlated) but prior Exp03e/Exp03h/Exp03j conclusions must not be reused per task rules, its labeled-failure structure does not fit a continuous-prediction task, and most channels are binary state bits. Not selected."
+  },
+
+  "application": {
+    "user": "engineer calibrating / monitoring the Silverbox nonlinear rig",
+    "predict_target": "output voltage y(t+h), V",
+    "horizons_steps": [1, 5, 10],
+    "horizons_ms": [1.638, 8.192, 16.384],
+    "primary_horizon": 1,
+    "available_information": "features = [u(t)..u(t-15), y(t)..y(t-15)] (32 past/current observations). No future exogenous inputs given to any method. y's past values are inputs and are quantized under the same rule.",
+    "low_precision_use": "edge telemetry uplink of U and Y at reduced precision; central server keeps the same deployed model. Only error-vs-bits curve, payload, and inference latency are quantified.",
+    "acceptable_error_requirement": "APPLICATION_REQUIREMENT_UNSPECIFIED — no authoritative external error requirement found; deliver error-bit curves only, do NOT claim deployment value. Question 5 (fewer bits under same acceptable error) is therefore UNDETERMINED."
+  },
+
+  "splits": {
+    "scheme": "contiguous time-ordered, target-time isolated (v3 scheme, buffer = max_h - 1 = 9 rows at each boundary)",
+    "n_rows_features": 131046,
+    "train_rows": [0, 98275], "n_train": 98276,
+    "val_rows": [98285, 114656], "n_val": 16372,
+    "test_rows": [114674, 131045], "n_test": 16372,
+    "target_time_boundaries": {"train": [17, 98301], "val": [98302, 114682], "test": [114691, 131071]},
+    "leakage_guarantee": "last train target (98301) < first val target (98302); last val target (114682) < first test target (114691)"
+  },
+
+  "preprocessing": {
+    "train_only": [
+      "mean removal: train-segment means only (u mean 0.00618681 V, y mean 0.00080569 V)",
+      "quantizer calibration: per-channel [a_j,b_j] = min/max of RAW channel values over TRAIN feature rows only (U: [-0.12315, 0.14945], Y: [-0.30028, 0.27576]); no constant channels; ranges fixed for ALL bit conditions",
+      "ridge readouts fitted on TRAIN only",
+      "baseline hyperparameters (alpha) fixed, NOT tuned on validation in this round (v3 fixed-alpha design, see tuning_budget)"
+    ],
+    "quantizer": "q_j(x) = round((clip(x,a_j,b_j)-a_j)/(b_j-a_j)*(2^b-1)); x_hat = a_j + q*(b_j-a_j)/(2^b-1); quantize at RAW CHANNEL level, then build history features; evaluation never updates ranges/scalers; unquantized truth retained for scoring (target NEVER quantized); per-channel clip/saturation rates reported",
+    "saturation_handling": "clip to [a_j,b_j] then quantize; clip rate reported per channel per bit condition"
+  },
+
+  "models": {
+    "persistence": "y(t+1) predicted by y(t) (horizon h: y(t) predicts y(t+h)); no fit",
+    "ridge_arx": "Ridge(alpha=1.0) on 32 past-observation features, fitted on train; separate readout per horizon (H1 primary). Practical linear baseline.",
+    "random_esn": "ESN with dense-ish random sparse W (nnz matched ~ MaleCNS nnz before coalesce), Win ~ N(0, 0.5^2/32), bias ~ N(0, 0.01^2), tanh, leak=0.5, rho=0.9, ridge readout alpha=1.0 on scaled states. One matrix per common seed.",
+    "malecns": "MaleCNS top-2048 connectome (SHA256 d1feaeb8b3753623fdba8a42c9a0267fc64dbeaffa6582c1234fb3ecf375f9d9), log1p(|W|)*sign, scaled so operator-2-norm=0.9 (power iteration, 100 iters, init seed 123), same Win/bias/leak/rho/readout as random_esn. Non-topology factors shared exactly with random ESN and surrogates.",
+    "surrogates": "community_degree_swap_control(MaleCNS, community_labels, seed in {3001,3002,3003}, swap_factor=3.0, strength_match=IPF). Preserves every node's in/out degree EXACTLY and community-pair edge-count matrix EXACTLY (block_l1 = 0 verified); strength matched via IPF (relative error ~1e-4). 3 independent surrogates.",
+    "surrogate_note": "D/C contrast reuses the random ESN; surrogate arms are independent graphs. Reused results are NOT counted as new independent samples (no double counting in inference).",
+    "tuning_budget": "ridge alpha=1.0 (fixed from v3, no per-method grid search this round — the manipulated factor is input bits, not model capacity; equal budget by construction). ESN rho=0.9/leak=0.5/input_scale=0.5 fixed from v3. No NARX (out of scope: reservoir vs linear vs persistence). Validation used only to confirm no selection was needed; settings frozen before evaluation.",
+    "seeds": {"common_init_seeds": [7, 21, 42, 99, 123], "use": "random ESN matrices + ESN Win/bias init (Win/bias per seed). MaleCNS and surrogates have FIXED W (connectome graph); their Win/bias use the same per-seed draws as random ESN (shared non-topology factors).", "surrogate_seeds": [3001, 3002, 3003]},
+    "execution_matrix": {
+      "methods": ["persistence", "ridge_arx", "random_esn", "malecns", "surrogate_3001", "surrogate_3002", "surrogate_3003"],
+      "random_esn_instances": "5 (one per common seed; matrix per seed)",
+      "malecns_instances": "5 (same fixed W; Win/bias per common seed)",
+      "surrogate_instances": "15 (3 fixed surrogate W x 5 common seeds for Win/bias)",
+      "bit_conditions": ["unquantized", 12, 8, 4],
+      "horizons": [1, 5, 10],
+      "total_eval_arms": "7 methods x 4 bits x (5 seeds for ESN-family) = 140 ESN-family evals + 7*4 for deterministic arms = 168 total model-evaluations"
+    }
+  },
+
+  "primary_metrics": {
+    "M1": "MAE (V) at 8-bit (PRIMARY bit condition), same evaluation samples across methods; reported in original units",
+    "M2": "MaleCNS - mean(matched surrogate) MAE difference at 8-bit, seed-aligned (same common seed on both sides); positive = MaleCNS worse",
+    "M3": "MaleCNS - ridge_arx (pre-specified practical baseline) MAE difference at 8-bit; positive = MaleCNS worse"
+  },
+  "secondary_metrics": ["RMSE per method per bit", "absolute MAE per method per bit", "degradation(method,b) = MAE(method,b) - MAE(method,unquantized) reported ALONGSIDE absolute MAE", "per-channel clip rates per bit", "inference latency", "payload bytes"],
+  "descriptive_conditions": ["12-bit and 4-bit are DESCRIPTIVE sensitivity conditions; 8-bit is the pre-registered primary condition. Do not swap primary condition based on observed results.", "H5/H10 horizons are descriptive; H1 is primary."],
+
+  "uncertainty": {
+    "method": "paired block bootstrap (time-dependent): resample contiguous blocks of length L=11 (first lag with |ACF|<0.05 of the test-segment target h1, computed from train/val dependency info before evaluation; capped 200) over the per-sample paired error differences (same sample index both sides). B=2000, rng seed=20261015.",
+    "units": "time blocks within the single test segment. Variation sources kept separate: (a) time (block bootstrap), (b) initialization (common seed, ESN family), (c) surrogate identity (3 surrogates, reported individually, NOT pooled into the seed bootstrap). Reused random ESN arms are not new independent samples.",
+    "multiplicity": "3 primary contrasts (M1 vs each of: surrogate-pooled, ridge baseline) + descriptive bit/horizon conditions. Primary contrasts adjusted with Bonferroni (alpha 0.05/3); all secondary conditions marked EXPLORATORY with no multiplicity correction.",
+    "ci_labeling": "CIs on MAE differences are MAE-difference CIs; never label as RMSE CIs."
+  },
+
+  "payload_and_cost": {
+    "theoretical_payload": "channels(2) x bits x updates(16372 eval samples) via true bit packing ceil(n*b/8) per channel; unquantized reference = float64 (8 bytes) per sample per channel",
+    "actual_packed_bytes": "computed from the actual integer codes over the eval window; timestamps/mask/packet headers NOT included (no such framing in this dataset) and explicitly excluded from the byte count",
+    "inference_latency": "measured end-to-end per prediction: quantize+dequantize + feature assembly + model forward (reservoir step or linear), p50/p95, same code path for all arms",
+    "claims_limit": "NumPy int64 arrays are NOT 4-bit storage; float64-simulated input quantization is NOT an INT8 model deployment. No communication or hardware energy was measured -> data-payload change claims only, NEVER energy claims. No energy measurement engineering in this round."
+  },
+
+  "runtime_object_audit": "hash the matrix each reservoir ACTUALLY holds (post log1p+rho scaling), not the raw input; 9 named arms must hold 9 distinct runtime matrices (verified in VERIFY.json)",
+  "warmup_reset": "ESN state reset to zero at the start of the evaluation window; identical rule for every method, seed, surrogate, and bit condition. No state carried from train.",
+  "stop_conditions": {
+    "time_budget_hours": 7.0,
+    "phase_budgets": {"asset_selection_min": 45, "protocol_quantization_min": 75, "verification_formal_eval_min": 240, "analysis_delivery_min": 60},
+    "runtime_estimate": "ESN reservoir: 0.07 ms/step; full formal evaluation projected ~2-4 min wall clock (well under 240 min); no count reduction needed pre-lock",
+    "hard_rules": [
+      "after seeing evaluation results: NO added seeds, surrogates, datasets, or tuning",
+      "do not replace 8-bit primary with 4-bit because 4-bit looks best",
+      "negative or null results are valid outcomes; close the round and deliver",
+      "if a real bug is found: preserve failed results, fix affected part, record it; never modify the experiment because results are unfavorable"
+    ]
+  },
+
+  "out_of_scope_future_work": ["async data updates", "missing data / packet loss", "synchronization correction", "FOA / LSM / pruning / new hardware", "energy measurement", "retraining-per-bit optimum (separate study)"],
+
+  "artifacts_hashed_at_lock": {
+    "results/prepared.npz": "e8f68b21189c94237dfe495ea0d0323614a871eb25ebae796f7c009e621d551f",
+    "results/matrix_audit.json": "a879837432d77d06cfc3f1ea435c248af69b150de53b8abf56be2e56e1972849",
+    "results/VERIFY.json": "c4bead2dffd38e9095ef9c2d62080e95ad509dabcb2961b7aab70463aae4a477",
+    "src/quant.py": "a02b696dada7604d638a98acfe86cfd3f43d3457b12bd23196ff91b33287d85e",
+    "src/prepare.py": "b0280500bba24c50240e330a069ce3ee80a0b3e5839aa65879725d23d9a0ec9f",
+    "src/surrogates.py": "b85b5edcb85cb89a6c79baa2de56a047962da85105124f78a543f852b36d0e24",
+    "src/verify.py": "ec075791ebabf31a6e330d66556a9639f38b7bee1706b5ac93856887cc92aae3"
+  },
+  "quantized_feature_hashes": {
+    "unquantized": "2fd7bcbcd32e74d9ff831c09dd0a21728d5f34f362650fbac5e460d8f2e7e48d",
+    "12": "abc74c26d9d568f5893354cbf94edff547f12b1ffbe24c650e9c10f7f1c9db6b",
+    "8": "79c3d76bb6b778009ab54369bb5ef78f11f6f18121de5ddfd5e2066a0ec44106",
+    "4": "e7b8d6b6776e831c93109adbc9b4f97321de1a46c0bc3e35b383d5de3ef5d97d"
+  },
+  "matrix_hashes": {
+    "malecns_raw_csr": "76a591a5eb77cf45342839ddb6e3b2238528bb0fbf57b604a0c5478a9bb8946a",
+    "surrogate_3001_raw_csr": "7851db4a51fb8bae24f11199b88921f0ce3cdcce66e26e579dea0e931c171ebb",
+    "surrogate_3002_raw_csr": "707a4a83177cf89a72b0133562432343df82c37746c083342b31d5245ae01c53",
+    "surrogate_3003_raw_csr": "3a660b9aadc7caef69cd733f877e735fd95f7b4f7a19e96cb531a8208bdc6153",
+    "note": "runtime (post log1p+rho) hashes recorded in VERIFY.json matrix_audit; 9 distinct runtime matrices verified"
+  },
+  "structural_stats": {
+    "malecns": {"nnz": 203285, "density": 0.0485},
+    "surrogates": "nnz=203285 exact; community_block_edge_l1_fraction=0.0 (all 3); strength IPF relative error ~1e-4",
+    "random_esn": "nnz ~198.3k (post self-loop/duplicate coalesce, seed-dependent), same construction rule for all seeds"
+  }
+}

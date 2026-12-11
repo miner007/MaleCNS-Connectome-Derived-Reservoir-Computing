@@ -1,0 +1,10 @@
+Feature,Config A (original),Config B (seed-7 trial),Config C (follow-up)
+Seeds,7,21,42,99,123,7,0-9
+Win/bias,Fixed per model (saved),Same as A,Re-randomized per seed (deterministic)
+Scaler,Per-model (saved in checkpoint),Same as A,Shared from seed-7 MaleCNS
+Readout,Per-model (saved in checkpoint),Same as A,Retrained Ridge(a=1) per (seed,graph)
+Graph W,Original MaleCNS + 20 surrogates,Same as A,Regenerated (same procedure, cached)
+H3 seed-7 (mV),44.68 / 45.81 (d=-1.12),Same,44.68 / 45.94 (d=-1.26)
+H3 multi-seed,N/A,N/A,10/10 neg, mean -0.72, CI [-0.94,-0.52]
+H1,MC only (seed 7),MC only (seed 7),MC vs 20 surr, all 10 seeds, 29 lags
+H2,MC vs 20 surr (seed 7),Same,MC vs 20 surr, all 10 seeds, 500 pairs

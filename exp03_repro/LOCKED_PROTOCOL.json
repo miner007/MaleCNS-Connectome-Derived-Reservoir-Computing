@@ -1,0 +1,42 @@
+{
+ "protocol_id": "Exp03-PhaseB-SilverboxFreeRun-v1",
+ "locked_before_formal_evaluation": true,
+ "note": "Locked BEFORE the full free-run evaluation. Ex post extension (Silverbox reused from Exp03k); NOT a preregistration. Finite study budget (20 surrogates x 5 seeds) - no statistical power guarantee claimed.",
+ "task": "Silverbox SNLS 80mV free-run system identification (official nonlinearbenchmark.org free-run protocol)",
+ "data": {
+   "file": "silverbox_snls.npz", "sha256": "dadc6775c925440c75496e9009ae75aa1753c1be",
+   "records": {"V1": "input u(t) (V)", "V2": "output y(t) (V)"}, "n_samples": 131072,
+   "fs_hz": 610.35, "fs_note": "official corrected rate (v3); the 51.2 kHz value was RETRACTED",
+   "preprocessing": "detrend (subtract overall mean) both channels; convert to mV (x1000)",
+   "official_segments_0based": {"train": "[40650:105711] (75% of multisine)", "test_multisine": "[105711:127399]", "test_arrow_full": "[100:40574]", "test_arrow_noex": "[100:32099]"},
+   "split_source": "https://github.com/TheoRutschke/lsdsvf-silverbox-ct-nlsysid (Shared_SilverboxEval/sb_load_splits.m) + nonlinearbenchmark.org",
+   "data_caveat": "our cached record is the full 131072-sample file; the official multisine/arrow segment indices apply directly. Silverbox was previously used (Exp03k custom split) - this free-run uses the OFFICIAL segments, a different (ex post) configuration."
+ },
+ "free_run": {
+   "definition": "initialize reservoir state from train tail (warmup), then advance the state by the MODEL only using u(t); NEVER read the true test y to update the state. This is free-run simulation, distinct from the original update(u_t,y_t) one-step prediction.",
+   "init": "state reset to zero then warmup over train tail; y(0) for baselines = first test y (official allowed initial y)",
+   "metric_trim_n_init": 50,
+   "rmse_def": "RMSE = sqrt(mean(e^2)); NRMSE = RMSE/std(y); both computed after trimming n_init=50 samples (official sb_error_metrics)"
+ },
+ "methods": {
+   "linear_dynamic": "ARX y(t)=a*y(t-1)+b*u(t)+c*u(t-1)+d (Ridge alpha=1.0), fit on train",
+   "narx": "NARX y(t)=MLP(32, tanh) on [y(t-1),u(t),u(t-1), y(t-1)^2, u(t)*u(t-1)] (public nonlinear system-id baseline class), fit on train, free-run",
+   "random_esn": "2048-node random sparse ESN (density matched), spectral-radius 0.9; recurrent-graph seed SEPARATE from input/bias seed (graph seed 9000+init_seed)",
+   "malecns": "MaleCNS2048 (hash d1feaeb8) ESN, spectral-radius 0.9, leak 0.5, tanh, log_compress; 5 shared init seeds [7,21,42,99,123]",
+   "surrogate_ensemble": "20 INDEPENDENT community-degree-swap graphs (each preserves every node in/out degree exactly + community-pair edge-count matrix exactly; strengths IPF-matched to MaleCNS; re-normalized to spectral radius 0.9) x 5 shared init seeds; surrogate graph seeds 7000-7019; swap_factor 10.0"
+ },
+ "per_graph_verification": "each surrogate audited for degree/block/strength preservation vs MaleCNS (structural_audit); approximate preservation reported as error, not claimed exact",
+ "tuning": "hyperparameters (ridge alpha, MLP size, leak, spectral radius) FIXED from the archived Exp03d/Exp03m configs on train/val; TEST never used for tuning, graph selection, early stopping, or readout selection",
+ "primary_contrasts": ["MaleCNS vs nonlinear practical baseline (NARX)", "MaleCNS vs matched-surrogate ensemble (pooled 20 graphs)"],
+ "secondary_contrasts": ["MaleCNS vs random ESN", "MaleCNS vs linear", "per-surrogate vs MaleCNS"],
+ "statistics": {
+   "unit": "crossed design: 20 surrogate graphs x 5 shared init seeds; MaleCNS/random share the same 5 init seeds. The 100 surrogate (graph,seed) cells are NOT 100 independent MaleCNS replications.",
+   "malecns_vs_surr": "pool the 20 graphs' per-seed RMSE (average over graphs) then paired bootstrap over the 5 seeds; also report per-graph distribution (20 graphs). Intervals cover the resampled unit (seeds or graphs) only - NOT graph-regeneration or retraining variability.",
+   "malecns_vs_narx_random": "paired bootstrap over 5 seeds",
+   "multiple_comparisons": "2 primary contrasts; secondary contrasts marked exploratory (no family-wide adjustment beyond reporting)",
+   "note": "no power guarantee; a null here is 'not resolved at this budget', not proof of equivalence"
+ },
+ "cost": {"measure": ["end-to-end latency (free-run ms/sample)", "peak memory (MB)"], "energy": "NOT measured (out of scope this round); time/memory/FLOPs/payload are NOT energy"},
+ "application_requirement": "APPLICATION_REQUIREMENT_UNSPECIFIED (no application error tolerance provided); report error-latency-memory trade-offs, do not declare deployable",
+ "stop_condition": "single fixed run; no re-running to chase significance; if over 7h budget, save completed portion + resume command (not reached: ~25 min)"
+}

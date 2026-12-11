@@ -1,0 +1,321 @@
+{
+ "primary_table_note": "H1/H5/H10 reported separately; 8-bit primary condition; ESN = mean of per-seed MAE; surrogates individual + pooled",
+ "primary": {
+  "H1_8bit": {
+   "malecns": {
+    "mae_V": 0.0028189748365348337,
+    "mae_unquant_V": 0.000204191871360542,
+    "degradation_abs_V": 0.0026147829651742916,
+    "degradation_pct": 1280.551937622122
+   },
+   "surrogate_3001": {
+    "mae_V": 0.0028226632772088067,
+    "mae_unquant_V": 0.00020401331954165284,
+    "degradation_abs_V": 0.0026186499576671537,
+    "degradation_pct": 1283.5681334681246
+   },
+   "surrogate_3002": {
+    "mae_V": 0.002820951453451596,
+    "mae_unquant_V": 0.00020409997240971472,
+    "degradation_abs_V": 0.0026168514810418816,
+    "degradation_pct": 1282.1420062658103
+   },
+   "surrogate_3003": {
+    "mae_V": 0.0028193388640409853,
+    "mae_unquant_V": 0.00020418666034581625,
+    "degradation_abs_V": 0.002615152203695169,
+    "degradation_pct": 1280.7654521926527
+   },
+   "random_esn": {
+    "mae_V": 0.002085941498921674,
+    "mae_unquant_V": 0.0002052810414573919,
+    "degradation_abs_V": 0.001880660457464282,
+    "degradation_pct": 916.1393785380963
+   },
+   "ridge_arx": {
+    "mae_V": 0.0012848499525086041,
+    "mae_unquant_V": 0.00028613186293725883,
+    "degradation_abs_V": 0.0009987180895713454,
+    "degradation_pct": 349.0412005566601
+   },
+   "surrogate_pooled": {
+    "mae_V": 0.002820984531567129,
+    "note": "mean of the 3 individually-listed surrogate MAEs (marked pooled)"
+   }
+  },
+  "H5_8bit": {
+   "malecns": {
+    "mae_V": 0.026855063896894245,
+    "mae_unquant_V": 0.017295576300993765,
+    "degradation_abs_V": 0.00955948759590048,
+    "degradation_pct": 55.27128688594905
+   },
+   "surrogate_3001": {
+    "mae_V": 0.026852384292017167,
+    "mae_unquant_V": 0.017293919426981465,
+    "degradation_abs_V": 0.009558464865035702,
+    "degradation_pct": 55.27066842998508
+   },
+   "surrogate_3002": {
+    "mae_V": 0.02685221186287589,
+    "mae_unquant_V": 0.017294586298716507,
+    "degradation_abs_V": 0.009557625564159383,
+    "degradation_pct": 55.26368424822448
+   },
+   "surrogate_3003": {
+    "mae_V": 0.026824928053311735,
+    "mae_unquant_V": 0.017295075768710724,
+    "degradation_abs_V": 0.009529852284601011,
+    "degradation_pct": 55.10153532742472
+   },
+   "random_esn": {
+    "mae_V": 0.023831309388498232,
+    "mae_unquant_V": 0.017408796260441832,
+    "degradation_abs_V": 0.0064225131280564,
+    "degradation_pct": 36.892344720297146
+   },
+   "ridge_arx": {
+    "mae_V": 0.02017930210245598,
+    "mae_unquant_V": 0.017286371776930577,
+    "degradation_abs_V": 0.0028929303255254037,
+    "degradation_pct": 16.735324004694533
+   },
+   "surrogate_pooled": {
+    "mae_V": 0.026843174736068263,
+    "note": "mean of the 3 individually-listed surrogate MAEs (marked pooled)"
+   }
+  },
+  "H10_8bit": {
+   "malecns": {
+    "mae_V": 0.026008008440164942,
+    "mae_unquant_V": 0.023222748848032635,
+    "degradation_abs_V": 0.0027852595921323067,
+    "degradation_pct": 11.993668838942234
+   },
+   "surrogate_3001": {
+    "mae_V": 0.025986218303777887,
+    "mae_unquant_V": 0.023222392491842447,
+    "degradation_abs_V": 0.00276382581193544,
+    "degradation_pct": 11.901554987955336
+   },
+   "surrogate_3002": {
+    "mae_V": 0.026005811178538722,
+    "mae_unquant_V": 0.023221864482888967,
+    "degradation_abs_V": 0.0027839466956497555,
+    "degradation_pct": 11.988471889072933
+   },
+   "surrogate_3003": {
+    "mae_V": 0.026002958916110513,
+    "mae_unquant_V": 0.02322196569381006,
+    "degradation_abs_V": 0.002780993222300455,
+    "degradation_pct": 11.975701191573734
+   },
+   "random_esn": {
+    "mae_V": 0.02505899326586537,
+    "mae_unquant_V": 0.023332464677318497,
+    "degradation_abs_V": 0.0017265285885468724,
+    "degradation_pct": 7.3996837129051
+   },
+   "ridge_arx": {
+    "mae_V": 0.023809508402961747,
+    "mae_unquant_V": 0.023217069999353412,
+    "degradation_abs_V": 0.0005924384036083349,
+    "degradation_pct": 2.5517363027498052
+   },
+   "surrogate_pooled": {
+    "mae_V": 0.025998329466142375,
+    "note": "mean of the 3 individually-listed surrogate MAEs (marked pooled)"
+   }
+  }
+ },
+ "contrasts": [
+  {
+   "contrast": "M2: malecns - pooled_matched_surrogate (8-bit, H1)",
+   "role": "PRIMARY",
+   "unit": "MAE difference (V)",
+   "point_V": -2.009695032295476e-06,
+   "ci95_lo_V": -2.327749934355488e-06,
+   "ci95_hi_V": -1.7834553996368773e-06,
+   "ci95_excludes_zero": true,
+   "adj_ci_level": "1-0.05/3",
+   "adj_lo_V": -2.347713725841186e-06,
+   "adj_hi_V": -1.7656977105205926e-06,
+   "adj_excludes_zero": true,
+   "n_samples": 16372,
+   "ci_scope": "paired time-block bootstrap (L=11) over the seed/surrogate-averaged per-sample difference; does NOT cover seed or surrogate regeneration variability"
+  },
+  {
+   "contrast": "malecns - surrogate_3001 (8-bit, H1)",
+   "role": "SECONDARY (individual surrogate)",
+   "unit": "MAE difference (V)",
+   "point_V": -3.6884406739729217e-06,
+   "ci95_lo_V": -4.372461967628927e-06,
+   "ci95_hi_V": -3.1841198129786136e-06,
+   "ci95_excludes_zero": true,
+   "adj_ci_level": "1-0.05/3",
+   "adj_lo_V": -4.423986297879614e-06,
+   "adj_hi_V": -3.136212594100649e-06,
+   "adj_excludes_zero": true,
+   "n_samples": 16372,
+   "ci_scope": "paired time-block bootstrap (L=11) over the seed/surrogate-averaged per-sample difference; does NOT cover seed or surrogate regeneration variability"
+  },
+  {
+   "contrast": "malecns - surrogate_3002 (8-bit, H1)",
+   "role": "SECONDARY (individual surrogate)",
+   "unit": "MAE difference (V)",
+   "point_V": -1.976616916762096e-06,
+   "ci95_lo_V": -2.2333192482848705e-06,
+   "ci95_hi_V": -1.76801344216752e-06,
+   "ci95_excludes_zero": true,
+   "adj_ci_level": "1-0.05/3",
+   "adj_lo_V": -2.24823638278724e-06,
+   "adj_hi_V": -1.743595443199574e-06,
+   "adj_excludes_zero": true,
+   "n_samples": 16372,
+   "ci_scope": "paired time-block bootstrap (L=11) over the seed/surrogate-averaged per-sample difference; does NOT cover seed or surrogate regeneration variability"
+  },
+  {
+   "contrast": "malecns - surrogate_3003 (8-bit, H1)",
+   "role": "SECONDARY (individual surrogate)",
+   "unit": "MAE difference (V)",
+   "point_V": -3.640275061514103e-07,
+   "ci95_lo_V": -6.378055435855853e-07,
+   "ci95_hi_V": -1.624277380810857e-07,
+   "ci95_excludes_zero": true,
+   "adj_ci_level": "1-0.05/3",
+   "adj_lo_V": -6.514079935572985e-07,
+   "adj_hi_V": -1.4170973178680765e-07,
+   "adj_excludes_zero": true,
+   "n_samples": 16372,
+   "ci_scope": "paired time-block bootstrap (L=11) over the seed/surrogate-averaged per-sample difference; does NOT cover seed or surrogate regeneration variability"
+  },
+  {
+   "contrast": "M3: malecns - ridge_arx (8-bit, H1)",
+   "role": "PRIMARY",
+   "unit": "MAE difference (V)",
+   "point_V": 0.00153412488402623,
+   "ci95_lo_V": 0.001485916554675347,
+   "ci95_hi_V": 0.0015825779400713317,
+   "ci95_excludes_zero": true,
+   "adj_ci_level": "1-0.05/3",
+   "adj_lo_V": 0.0014829521479299103,
+   "adj_hi_V": 0.0015851397061999559,
+   "adj_excludes_zero": true,
+   "n_samples": 16372,
+   "ci_scope": "paired time-block bootstrap (L=11) over the seed/surrogate-averaged per-sample difference; does NOT cover seed or surrogate regeneration variability"
+  },
+  {
+   "contrast": "malecns - random_esn (8-bit, H1)",
+   "role": "SECONDARY",
+   "unit": "MAE difference (V)",
+   "point_V": 0.0007330333376131599,
+   "ci95_lo_V": 0.0007113606191351357,
+   "ci95_hi_V": 0.0007635350158521744,
+   "ci95_excludes_zero": true,
+   "adj_ci_level": "1-0.05/3",
+   "adj_lo_V": 0.0007098790020912474,
+   "adj_hi_V": 0.0007659640913539428,
+   "adj_excludes_zero": true,
+   "n_samples": 16372,
+   "ci_scope": "paired time-block bootstrap (L=11) over the seed/surrogate-averaged per-sample difference; does NOT cover seed or surrogate regeneration variability"
+  },
+  {
+   "contrast": "malecns - persistence_matched (8-bit, H1)",
+   "role": "SECONDARY (fair-input baseline)",
+   "unit": "MAE difference (V)",
+   "point_V": -0.020793095700196437,
+   "ci95_lo_V": -0.021646697427200233,
+   "ci95_hi_V": -0.0199493277511904,
+   "ci95_excludes_zero": true,
+   "adj_ci_level": "1-0.05/3",
+   "adj_lo_V": -0.021727951765326093,
+   "adj_hi_V": -0.019869990149386202,
+   "adj_excludes_zero": true,
+   "n_samples": 16372,
+   "ci_scope": "paired time-block bootstrap (L=11) over the seed/surrogate-averaged per-sample difference; does NOT cover seed or surrogate regeneration variability"
+  },
+  {
+   "contrast": "ridge_arx - persistence_matched (8-bit, H1)",
+   "role": "SECONDARY (fair-input baseline)",
+   "unit": "MAE difference (V)",
+   "point_V": -0.022327220584222672,
+   "ci95_lo_V": -0.023174578918455133,
+   "ci95_hi_V": -0.02148470033891519,
+   "ci95_excludes_zero": true,
+   "adj_ci_level": "1-0.05/3",
+   "adj_lo_V": -0.023268372095687183,
+   "adj_hi_V": -0.021391593896241602,
+   "adj_excludes_zero": true,
+   "n_samples": 16372,
+   "ci_scope": "paired time-block bootstrap (L=11) over the seed/surrogate-averaged per-sample difference; does NOT cover seed or surrogate regeneration variability"
+  }
+ ],
+ "persistence_matched_H1": {
+  "uq": 0.02359249143274588,
+  "q12": 0.02359315617214689,
+  "q8": 0.023612070536731273,
+  "q4": 0.025711859568050614
+ },
+ "persistence_unquant_ref_H1": {
+  "uq": 0.02359249143274588,
+  "q12": 0.02359249143274588,
+  "q8": 0.02359249143274588,
+  "q4": 0.02359249143274588
+ },
+ "payload": [
+  {
+   "condition": "float64",
+   "bits_per_value": 64,
+   "payload_bits": 2095616,
+   "bytes_per_channel": 130976,
+   "bytes_total_2ch": 261952,
+   "bytes_per_update_2ch": 16.0,
+   "pct_of_float64": 100.0,
+   "reduction_vs_float64_pct": 0.0,
+   "packing": "per-channel contiguous tight packing (ceil to byte); excludes timestamps/masks/packet headers",
+   "claim": "theoretical tight-packed payload (no physical packed byte stream emitted)"
+  },
+  {
+   "condition": "12-bit",
+   "bits_per_value": 12,
+   "payload_bits": 392928,
+   "bytes_per_channel": 24558,
+   "bytes_total_2ch": 49116,
+   "bytes_per_update_2ch": 3.0,
+   "pct_of_float64": 18.75,
+   "reduction_vs_float64_pct": 81.25,
+   "packing": "per-channel contiguous tight packing (ceil to byte); excludes timestamps/masks/packet headers",
+   "claim": "theoretical tight-packed payload (no physical packed byte stream emitted)"
+  },
+  {
+   "condition": "8-bit",
+   "bits_per_value": 8,
+   "payload_bits": 261952,
+   "bytes_per_channel": 16372,
+   "bytes_total_2ch": 32744,
+   "bytes_per_update_2ch": 2.0,
+   "pct_of_float64": 12.5,
+   "reduction_vs_float64_pct": 87.5,
+   "packing": "per-channel contiguous tight packing (ceil to byte); excludes timestamps/masks/packet headers",
+   "claim": "theoretical tight-packed payload (no physical packed byte stream emitted)"
+  },
+  {
+   "condition": "4-bit",
+   "bits_per_value": 4,
+   "payload_bits": 130976,
+   "bytes_per_channel": 8186,
+   "bytes_total_2ch": 16372,
+   "bytes_per_update_2ch": 1.0,
+   "pct_of_float64": 6.25,
+   "reduction_vs_float64_pct": 93.75,
+   "packing": "per-channel contiguous tight packing (ceil to byte); excludes timestamps/masks/packet headers",
+   "claim": "theoretical tight-packed payload (no physical packed byte stream emitted)"
+  }
+ ],
+ "block_len": 11,
+ "n_boot": 2000,
+ "boot_seed": 20261015,
+ "bonferroni_family": 3,
+ "bonferroni_note": "Protocol stated family=3 (M1+M2+M3); M1 is a descriptive per-method table (not a comparison), so 2 actual primary comparisons exist. The stricter /3 threshold is RETAINED conservatively; the discrepancy is documented, not hidden.",
+ "ts": "2026-10-15T18:30:54+0800"
+}

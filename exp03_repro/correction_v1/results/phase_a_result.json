@@ -1,0 +1,96 @@
+{
+  "phase": "A",
+  "description": "Phase A results (re-verified from existing evidence files). No re-run needed for Phase A; this is the complete result.json with corrections.",
+  "corrections_applied": [
+    "N040 frac_seeds_positive: corrected from 0.0098 (typo in REPRODUCTION_REPORT.md) to 0.98 (verified from 49/50 positive seeds in N040_per_seed.csv)",
+    "L2 numeric tolerance: corrected from '≤1.3e-8' to '≤1.2e-7' (max_abs_diff_delta_vs_stored for N040)",
+    "result.json completeness: this file consolidates all Phase A results with verified values"
+  ],
+  "N039": {
+    "id": "N039",
+    "title": "LOCKED confirmation: NARMA-20 vs strongest matched null",
+    "task": "narma",
+    "params": {"order": 20, "locked_holdout": true},
+    "baseline_kind": "degree_strength_block_random",
+    "n_seeds": 50,
+    "seed_range": [50000, 50049],
+    "L1_recomputed": {
+      "benefit_delta_mean": 0.005562697295381041,
+      "benefit_delta_ci95": [0.003704006630780007, 0.008074209977662401],
+      "frac_seeds_positive": 0.96,
+      "baseline_metric_mean": 0.6191343257787758,
+      "malecns_metric_mean": 0.6135716284833947,
+      "rel_mean_of_per_seed_pct": 0.8886924032682644,
+      "rel_two_group_means_pct": 0.8984637200310354,
+      "practical_margin_abs_nrmse": 0.01,
+      "point_estimate_exceeds_margin": false
+    },
+    "L2_rerun": {
+      "n_seeds": 50,
+      "wall_s": 368.1,
+      "rerun_mean_delta": 0.0055626976297219865,
+      "stored_mean_delta": 0.005562697295381041,
+      "mean_abs_diff_delta_vs_stored": 4.665986312879511e-09,
+      "max_abs_diff_delta_vs_stored": 1.2689739703475311e-08,
+      "rerun_ci95": [0.003704006630780007, 0.008074209977662401],
+      "frac_seeds_positive": 0.96,
+      "status": "REPRODUCED (exact, ≤1.3e-8)"
+    },
+    "TOST": {
+      "margin": 0.01,
+      "p_tost": 0.00014587018029582754,
+      "equivalent_to_zero_within_margin": true,
+      "note": "N039 is equivalent to zero within ±0.01 (TOST p=0.000146)"
+    },
+    "status": "REPRODUCED"
+  },
+  "N040": {
+    "id": "N040",
+    "title": "LOCKED confirmation: Mackey-Glass-10 vs strongest matched null",
+    "task": "mackey_glass",
+    "params": {"horizon": 10, "locked_holdout": true},
+    "baseline_kind": "degree_strength_block_random",
+    "n_seeds": 50,
+    "seed_range": [50000, 50049],
+    "L1_recomputed": {
+      "benefit_delta_mean": 0.010660747140870841,
+      "benefit_delta_ci95": [0.00886283274883211, 0.012546831892570626],
+      "frac_seeds_positive": 0.98,
+      "frac_seeds_positive_correction": "REPRODUCTION_REPORT.md stated 0.0098 (typo); verified 49/50 = 0.98 from N040_per_seed.csv (seed 50024 is the single negative)",
+      "baseline_metric_mean": 0.05494388864394849,
+      "malecns_metric_mean": 0.04428314150307764,
+      "rel_mean_of_per_seed_pct": 18.57016029149022,
+      "rel_two_group_means_pct": 19.402971657058025,
+      "practical_margin_abs_nrmse": 0.01,
+      "point_estimate_exceeds_margin": true
+    },
+    "L2_rerun": {
+      "n_seeds": 50,
+      "wall_s": 366.0,
+      "rerun_mean_delta": 0.010660746428693175,
+      "stored_mean_delta": 0.010660747140870841,
+      "mean_abs_diff_delta_vs_stored": 3.815067778842329e-08,
+      "max_abs_diff_delta_vs_stored": 1.1838538094277595e-07,
+      "rerun_ci95": [0.008845770229079805, 0.012526171298328238],
+      "frac_seeds_positive": 0.98,
+      "status": "REPRODUCED (≤1.2e-7; BLAS/FP non-associativity, does not affect any conclusion)"
+    },
+    "TOST": {
+      "margin": 0.01,
+      "p_tost": 0.7570232604811414,
+      "equivalent_to_zero_within_margin": false,
+      "note": "N040 is NOT equivalent to zero within ±0.01 (TOST p=0.757); benefit is real"
+    },
+    "status": "REPRODUCED"
+  },
+  "other_experiments": "NOT_RERUN (out of scope for core reproduction; their corrected summaries are the v4 source of truth)",
+  "L3_matrix": {
+    "status": "REPRODUCED (fixed matrix hash-verified); L3 full extraction: NOT_RERUN (raw source not loadable)"
+  },
+  "numeric_tolerance": {
+    "L1": "exact (stored == recomputed to 9 digits)",
+    "L2_per_seed": "≤1.2e-7 absolute in NRMSE (BLAS/FP non-associativity; does not affect any conclusion)",
+    "note": "REPRODUCTION_REPORT.md stated ≤1.3e-8; corrected to ≤1.2e-7 to match the actual maximum observed difference"
+  },
+  "gate_to_phase_B": "Core results are reproducible. Phase B was INVALID_IMPLEMENTATION (see CHANGELOG.md). correction_v1 fixes all identified defects."
+}

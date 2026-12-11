@@ -1,0 +1,13 @@
+horizon,bits,persistence_matched_mae_V,persistence_unquant_ref_mae_V,note
+1,uq,0.02359249143274588,0.02359249143274588,matched: predict y(t+h) from quantized y_hat(t); scored vs unquantized y(t+h)
+1,q12,0.02359315617214689,0.02359249143274588,matched: predict y(t+h) from quantized y_hat(t); scored vs unquantized y(t+h)
+1,q8,0.023612070536731273,0.02359249143274588,matched: predict y(t+h) from quantized y_hat(t); scored vs unquantized y(t+h)
+1,q4,0.025711859568050614,0.02359249143274588,matched: predict y(t+h) from quantized y_hat(t); scored vs unquantized y(t+h)
+5,uq,0.06501752921182403,0.06501752921182403,matched: predict y(t+h) from quantized y_hat(t); scored vs unquantized y(t+h)
+5,q12,0.06501777538675184,0.06501752921182403,matched: predict y(t+h) from quantized y_hat(t); scored vs unquantized y(t+h)
+5,q8,0.06501906638904867,0.06501752921182403,matched: predict y(t+h) from quantized y_hat(t); scored vs unquantized y(t+h)
+5,q4,0.06539785909269731,0.06501752921182403,matched: predict y(t+h) from quantized y_hat(t); scored vs unquantized y(t+h)
+10,uq,0.03456294309891002,0.03456294309891002,matched: predict y(t+h) from quantized y_hat(t); scored vs unquantized y(t+h)
+10,q12,0.03456362990932107,0.03456294309891002,matched: predict y(t+h) from quantized y_hat(t); scored vs unquantized y(t+h)
+10,q8,0.0345812776933506,0.03456294309891002,matched: predict y(t+h) from quantized y_hat(t); scored vs unquantized y(t+h)
+10,q4,0.03604290370737539,0.03456294309891002,matched: predict y(t+h) from quantized y_hat(t); scored vs unquantized y(t+h)

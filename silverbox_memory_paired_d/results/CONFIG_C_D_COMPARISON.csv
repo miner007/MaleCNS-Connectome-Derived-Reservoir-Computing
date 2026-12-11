@@ -1,0 +1,11 @@
+Feature,Config C (followup),Config D (paired)
+Win/b,Separate draw per graph within seed,ONE draw per seed, shared by all 21 graphs
+Win/b determinism,Depends on graph order,Independent of graph order (verified)
+H1 test index,t >= k,t >= max(50, k)
+H1 nonlinear sensitivity,Not done,Poly-3 u(t) baseline
+H3 seed-7,44.68 / 45.94 (d=-1.26),44.68 / 45.94 (d=-1.09)
+H3 mean (10 seeds),-0.719, CI [-0.94,-0.52],-0.735, CI [-0.94,-0.53]
+H1 mean,+0.0316, CI [+0.026,+0.037],+0.0284, CI [+0.022,+0.034]
+H2 mean,-0.868, CI [-1.16,-0.61],-0.844, CI [-1.09,-0.59]
+H2 sign,10/10 negative,9/10 negative (seed 3: +0.061)
+H3 sign,10/10 negative,10/10 negative

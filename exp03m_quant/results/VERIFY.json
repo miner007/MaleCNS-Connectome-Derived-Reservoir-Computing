@@ -1,0 +1,173 @@
+{
+ "results": {
+  "quant_const_range": {
+   "pass": true,
+   "detail": "a=-0.1 b=0.2"
+  },
+  "quant_4bit_hand": {
+   "pass": true,
+   "detail": "q=[10, 8, 0, 15]"
+  },
+  "quant_4bit_xhat": {
+   "pass": true,
+   "detail": "xhat=[ 0.1   0.06 -0.1   0.2 ]"
+  },
+  "quant_4bit_clip": {
+   "pass": true,
+   "detail": "clip_frac=0.25"
+  },
+  "quant_8bit_hand": {
+   "pass": true,
+   "detail": "q8=[170, 128, 0, 255]"
+  },
+  "quant_8bit_xhat0": {
+   "pass": true,
+   "detail": "xhat[1]=0.050588235294"
+  },
+  "quant_constant": {
+   "pass": true,
+   "detail": "const=True xhat=[3. 3. 3.] clip=0.00e+00"
+  },
+  "bitpack": {
+   "pass": true,
+   "detail": "total=50 per_ch=50"
+  },
+  "quant_8bit_lsb_bound": {
+   "pass": true,
+   "detail": "max_err=5.343e-04 half_lsb=5.345e-04"
+  },
+  "calib_train_only": {
+   "pass": true,
+   "detail": "a=[-0.12315 -0.30028] vs train min=[-0.12315 -0.30028]; b=[0.14945 0.27576] vs max=[0.14945 0.27576]"
+  },
+  "clip_rate_eval_est": {
+   "pass": true,
+   "detail": "eval out-of-train-range fraction U=0.0000 Y=0.0000 (reported formally per bit condition)"
+  },
+  "no_future_leakage": {
+   "pass": true,
+   "detail": "row 500: feature time t=516, uses u(t-15..t), y(t-15..t) only"
+  },
+  "target_is_future": {
+   "pass": true,
+   "detail": "h1 target y(517)"
+  },
+  "feature_window_bound": {
+   "pass": true,
+   "detail": "last feature time t=131061, last target t=131071"
+  },
+  "split_no_target_overlap": {
+   "pass": true,
+   "detail": "train targets end t=98301, val start t=98302; val end t=114682, test start t=114691"
+  },
+  "quantize_before_features": {
+   "pass": true,
+   "detail": "feature row rebuilt from quantized raw channels (train-mean removed) matches direct slice"
+  },
+  "same_scorable_samples": {
+   "pass": true,
+   "detail": "eval rows 114674..131045 (n=16372) identical across all methods/bits (single shared index array)"
+  },
+  "identical_information": {
+   "pass": true,
+   "detail": "all methods share X/targets/split from prepared.npz; only input-bit transform differs"
+  },
+  "warmup_reset_zero": {
+   "pass": true,
+   "detail": "ESN.run starts h=zeros (fresh per window); single-step state = leak*tanh(Win@x+bias) verified"
+  },
+  "csv_recomputability": {
+   "pass": true,
+   "detail": "recomputed MAE from predictions_q8_h1.csv: 0.0028459793 vs stored 0.0028459793 (max diff 6.51e-18)"
+  },
+  "matrix_name_mapping": {
+   "pass": true,
+   "detail": "9 distinct runtime matrices for 9 named arms (no name-based routing)"
+  },
+  "surrogate_structural_match": {
+   "pass": true,
+   "detail": "community_block_edge_l1_fraction=[0.0, 0.0, 0.0] (0 = exact block-count preservation)"
+  },
+  "runtime_object_audit": {
+   "pass": true,
+   "detail": "audited the matrix the reservoir actually holds (after log1p+rho scaling): op-2-norm=0.9784 (rho target 0.9)"
+  }
+ },
+ "matrix_audit": {
+  "malecns": {
+   "runtime_W_sha256": "4d6ffe1db5dde4e3a225b74c1acb860335990d43803ea99fdf773fae55514f0b",
+   "nnz": 203285,
+   "input_dim": 32,
+   "Win_sha256": "81ba1ed9197a17c9b53525c593330a3cfc67069bd7e587a43396874b4996a769",
+   "runtime_W_op2norm": 0.9783816921937165
+  },
+  "surrogate_3001": {
+   "runtime_W_sha256": "a2700ddd0698ac9edebb37ad264d007687549d1b871291010c541d11a0d86807",
+   "nnz": 203285
+  },
+  "surrogate_3002": {
+   "runtime_W_sha256": "9499d6d590bfb78dbad67314409d2ee06d4f6d982936647f4c477d060c45c1da",
+   "nnz": 203285
+  },
+  "surrogate_3003": {
+   "runtime_W_sha256": "fc3b693d5ecdc13859338ac2dc26264da90ffa928d55b9bc83d00c8a3c2a9d19",
+   "nnz": 203285
+  },
+  "random_esn_7": {
+   "runtime_W_sha256": "c8f32a1c6393cd70118e2051f0dda35ff929018b17bb5e0863cd423917b9bcf1",
+   "nnz": 198458
+  },
+  "random_esn_21": {
+   "runtime_W_sha256": "ea4905ce0430a9ea70c027286c031e587234099b60ee12a86e5f3bfd9843d6c7",
+   "nnz": 198381
+  },
+  "random_esn_42": {
+   "runtime_W_sha256": "e2482aab3f46c7d1fc397d63d4e80712c6e0b76a66aaeb0a795d01f9a6fa10f7",
+   "nnz": 198359
+  },
+  "random_esn_99": {
+   "runtime_W_sha256": "b2eb509882f9024aeb406adb375ee272a77d2fab391f997d38a4658aa2cfef7b",
+   "nnz": 198275
+  },
+  "random_esn_123": {
+   "runtime_W_sha256": "db319cdced8b052a0f65a772ae35ee73b653b0ce5487fa52f2ed3e66a0133b9c",
+   "nnz": 198253
+  },
+  "surr_stats": {
+   "3001": {
+    "native_nnz": 203285,
+    "control_nnz": 203285,
+    "out_degree_mean_abs_diff": 0.0,
+    "in_degree_mean_abs_diff": 0.0,
+    "out_strength_mean_relative_error": 1.2655934985550002e-12,
+    "in_strength_mean_relative_error": 0.00012216933456219662,
+    "community_block_edge_l1_fraction": 0.0,
+    "accepted_swaps": 327123
+   },
+   "3002": {
+    "native_nnz": 203285,
+    "control_nnz": 203285,
+    "out_degree_mean_abs_diff": 0.0,
+    "in_degree_mean_abs_diff": 0.0,
+    "out_strength_mean_relative_error": 1.2655773606753398e-12,
+    "in_strength_mean_relative_error": 0.00012097598778144426,
+    "community_block_edge_l1_fraction": 0.0,
+    "accepted_swaps": 327474
+   },
+   "3003": {
+    "native_nnz": 203285,
+    "control_nnz": 203285,
+    "out_degree_mean_abs_diff": 0.0,
+    "in_degree_mean_abs_diff": 0.0,
+    "out_strength_mean_relative_error": 1.2655923321927001e-12,
+    "in_strength_mean_relative_error": 0.0001229819537762014,
+    "community_block_edge_l1_fraction": 0.0,
+    "accepted_swaps": 327383
+   }
+  }
+ },
+ "n_pass": 23,
+ "n_deferred": 0,
+ "failures": [],
+ "ts": "2026-10-15T04:39:18+0800"
+}

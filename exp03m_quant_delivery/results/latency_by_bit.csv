@@ -1,0 +1,33 @@
+bits,method,p50_ms,p95_ms,note
+unquantized(float64),persistence,0.0,0.0,"identity, no compute"
+unquantized(float64),ridge_arx,0.05014549242332578,0.05345848039723933,per-step cost (state update + readout)
+unquantized(float64),random_esn,0.12825800513383,0.13327951601240784,per-step cost (state update + readout)
+unquantized(float64),malecns,0.1315695117227733,0.13583204563474283,per-step cost (state update + readout)
+unquantized(float64),surrogate_3001,0.1339089940302074,0.14377204788615927,per-step cost (state update + readout)
+unquantized(float64),surrogate_3002,0.1334730040980503,0.13651301414938644,per-step cost (state update + readout)
+unquantized(float64),surrogate_3003,0.13210051110945642,0.13619148812722415,per-step cost (state update + readout)
+unquantized(float64),malecns_full_window,361.6551889863331,361.6551889863331,"full 5000-sample window (state carried), total ms"
+12,persistence,0.0,0.0,"identity, no compute"
+12,ridge_arx,0.05030498141422868,0.05292055720929056,per-step cost (state update + readout)
+12,random_esn,0.12656049511861056,0.1308285427512601,per-step cost (state update + readout)
+12,malecns,0.13141450472176075,0.13549605355365202,per-step cost (state update + readout)
+12,surrogate_3001,0.13936949835624546,0.14461305981967595,per-step cost (state update + readout)
+12,surrogate_3002,0.1321360032306984,0.1373614984913729,per-step cost (state update + readout)
+12,surrogate_3003,0.13115399633534253,0.13845559733454138,per-step cost (state update + readout)
+12,malecns_full_window,360.3919049783144,360.3919049783144,"full 5000-sample window (state carried), total ms"
+8,persistence,0.0,0.0,"identity, no compute"
+8,ridge_arx,0.05048600723966956,0.059090147260576466,per-step cost (state update + readout)
+8,random_esn,0.128294006572105,0.134578556753695,per-step cost (state update + readout)
+8,malecns,0.1336090062977746,0.157864490756765,per-step cost (state update + readout)
+8,surrogate_3001,0.1338895090157166,0.13961295917397365,per-step cost (state update + readout)
+8,surrogate_3002,0.13401999603956938,0.13964747631689534,per-step cost (state update + readout)
+8,surrogate_3003,0.1322665048064664,0.14053853956284001,per-step cost (state update + readout)
+8,malecns_full_window,363.1594240141567,363.1594240141567,"full 5000-sample window (state carried), total ms"
+4,persistence,0.0,0.0,"identity, no compute"
+4,ridge_arx,0.05119750858284533,0.054093550716061145,per-step cost (state update + readout)
+4,random_esn,0.12800849799532443,0.13355453556869176,per-step cost (state update + readout)
+4,malecns,0.1328129874309525,0.13739806017838416,per-step cost (state update + readout)
+4,surrogate_3001,0.1338139845756814,0.1408125157468021,per-step cost (state update + readout)
+4,surrogate_3002,0.13353901158552617,0.13957057526567948,per-step cost (state update + readout)
+4,surrogate_3003,0.1322215102845803,0.1383639915729873,per-step cost (state update + readout)
+4,malecns_full_window,378.11879598302767,378.11879598302767,"full 5000-sample window (state carried), total ms"

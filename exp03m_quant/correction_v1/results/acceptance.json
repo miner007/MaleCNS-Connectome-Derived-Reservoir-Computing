@@ -1,0 +1,8 @@
+{
+ "A1_horizon_isolated": true,
+ "A2_M3_reconstructs": true,
+ "A3_predictions_source": "read-only from results/formal_predictions.npz (hash in manifest); not regenerated",
+ "A4_payload_8bit_8x": true,
+ "A5_adjusted_ci_present": true,
+ "A6_persistence_matched": true
+}

@@ -1,0 +1,7 @@
+record,contrast,delta_mV,ci_lo,ci_hi,excludes_zero,primary
+test_multisine,MaleCNS - surrogate_ensemble(20),-0.0014372468421584017,-0.005167769973169811,0.0011794386266544166,False,True
+test_multisine,MaleCNS - random_ESN,-0.004416605561240771,-0.012314787932983507,9.001217877937506e-05,False,False
+test_arrow_full,MaleCNS - surrogate_ensemble(20),-0.001246209275304011,-0.00444252931038136,0.0009829407540081548,False,True
+test_arrow_full,MaleCNS - random_ESN,-0.0038603099635949436,-0.010714951793157467,1.382551592001846e-05,False,False
+test_multisine,MaleCNS - NARX (nonlinear baseline),-0.029870167553414716,-0.11785464097647776,0.08313684109542692,False,True
+test_arrow_full,MaleCNS - NARX (nonlinear baseline),-0.12046773949984128,-0.19686892632507808,-0.021484474393257357,True,True

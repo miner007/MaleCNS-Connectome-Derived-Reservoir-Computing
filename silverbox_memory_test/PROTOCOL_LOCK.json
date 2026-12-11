@@ -1,0 +1,77 @@
+{
+  "protocol_id": "SilverboxMemoryTest-v1",
+  "locked": "2026-11-03",
+  "status": "pre-locked subsequent analysis on existing data",
+  "hypotheses": {
+    "H1": "MaleCNS retains more linearly decodable past-input info at task-relevant lags than surrogates",
+    "H2": "MaleCNS more accurately reconstructs output-voltage differences between similar-current/different-history time points",
+    "H3": "Under unified weight processing and paired init, MaleCNS has lower full-segment RMSE"
+  },
+  "data": {
+    "file": "silverbox_snls.npz",
+    "fs_hz": 610.35,
+    "n_samples": 131072,
+    "preprocessing": "detrend (subtract overall mean) + V->mV x1000",
+    "segments": {
+      "train": [40650, 105711],
+      "test_multisine": [105711, 127399],
+      "test_arrow_full": [100, 40574],
+      "test_arrow_noex": [100, 32099]
+    },
+    "primary_segment": "test_multisine",
+    "secondary_segment": "test_arrow_full",
+    "sensitivity_segment": "test_arrow_noex",
+    "n_init_trim": 50
+  },
+  "lag_selection": {
+    "candidate_range": [1, 50],
+    "criterion": "train block-out-of-sample MSE gain from adding u_{t-k} exceeds 1% of baseline MSE",
+    "block_size": 5000,
+    "block_gap": ">= max_lag",
+    "determined_from": "TRAIN ONLY"
+  },
+  "H1": {
+    "baseline_probe": "Ridge(alpha=1.0), input=[u_t], target=u_{t-k}",
+    "state_probe": "Ridge(alpha=1.0), input=[u_t, h_t], target=u_{t-k}",
+    "metric": "memory_gain(k) = MSE(baseline) - MSE(state), positive = h_t provides extra history info",
+    "aggregation": "weighted average over K (weights = train MSE gain)",
+    "sensitivity": "polynomial degree 3 u_t-only baseline",
+    "fitting_data": "TRAIN only",
+    "evaluation_data": "test (multisine primary)"
+  },
+  "H2": {
+    "pairing_reads": ["u", "time_index", "locked_rules"],
+    "pairing_forbidden": ["y", "model_predictions"],
+    "tau_current_mV": 1.0,
+    "history_window_W": 20,
+    "tau_history_mV": 5.0,
+    "window_overlap": "forbidden",
+    "max_use_per_point": 1,
+    "pair_ordering": "greedy first-come",
+    "metric": "RMSE of (model_diff - measured_diff) in mV",
+    "insufficient_data_rule": "mark INSUFFICIENT_DATA, do not relax thresholds"
+  },
+  "H3": {
+    "malecns_graph_sha_prefix": "d1feaeb8",
+    "n_surrogates": 20,
+    "surrogate_seeds": [7000, 7001, 7002, 7003, 7004, 7005, 7006, 7007, 7008, 7009, 7010, 7011, 7012, 7013, 7014, 7015, 7016, 7017, 7018, 7019],
+    "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "weight_transform": "log_compress -> spectral_radius normalize to 0.9",
+    "statistical_unit": "seed (not graph, not sample)",
+    "metric": "per-seed paired difference: MaleCNS RMSE - mean(20 surrogate RMSEs)"
+  },
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "bootstrap": {"B": 2000, "seed": 20261103, "method": "seed-level paired bootstrap"},
+  "execution": {
+    "step1": "seed 7 end-to-end trial (technical check)",
+    "step2": "fixed multi-seed run (seeds 0-9)",
+    "streaming": "stream h_t by model/segment, don't save all full states",
+    "ci_note": "intervals reflect seed-to-seed variability only"
+  },
+  "decision_rules": {
+    "all_positive": "results support task-relevant input history as possible explanation",
+    "H3_yes_H1_no": "weakens linear memory explanation ONLY if CI excludes pre-defined MDS",
+    "H1_yes_H2_no": "more history decodable; role in output reconstruction not established",
+    "H3_no": "retain original advantage as seed-7 old-configuration observation"
+  }
+}

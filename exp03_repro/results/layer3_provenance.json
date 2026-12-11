@@ -1,0 +1,44 @@
+{
+ "matrix_file": "malecns_top2048.npz",
+ "matrix_sha256": "d1feaeb8b3753623fdba8a42c9a0267fc64dbeaffa6582c1234fb3ecf375f9d9",
+ "matrix_sha256_matches_manuscript": true,
+ "n_nodes": 2048,
+ "n_edges": 203285,
+ "density": 0.04849059790241817,
+ "out_degree_mean": 99.26025390625,
+ "in_degree_mean": 99.26025390625,
+ "weight_abs_mean": 16.52330471997442,
+ "spectral_radius_raw": 4840.828851016937,
+ "signed": false,
+ "provenance": {
+  "source_url": "https://storage.googleapis.com/flyem-male-cns/v1.0/connectome-data/flat-connectome/connectome-weights-male-cns-v1.0-minconf-0.5.feather",
+  "dataset": "male-cns:v1.0",
+  "level": "neuron",
+  "requested_nodes": 2048,
+  "selection": "top_total_synaptic_strength",
+  "community_method": "greedy_modularity_abs_weight_undirected_native_graph",
+  "community_semantics": "algorithmic_not_anatomical_neuropil",
+  "n_communities": 7,
+  "signed": false
+ },
+ "normalization": {
+  "method": "log1p(|W|)*sign -> scale by 0.9/spectral_radius (largest |eigenvalue|, power iteration)",
+  "spectral_radius_target": 0.9,
+  "spectral_radius_after_eig": 0.9000000000138586,
+  "operator_2_norm_after": 0.9269386114989413,
+  "note": "Exp03d/03e use spectral-radius (eigenvalue) normalization; Exp03m train.py used a finite 100-step W@x power iteration (0.9/lambda_hat). These are different operations; the fixed matrix is normalized as archived here."
+ },
+ "extraction_params_documented": {
+  "selection_rule": "top 2048 by total synaptic strength",
+  "status_filter": "annotation status contains 'traced' or 'review' (traced_like)",
+  "min_synapses": 5,
+  "signed": false,
+  "selection_seed": 20260913,
+  "tie_breaking": "deterministic sort (stable, by strength then node id); see prepare_malecns_primary.py",
+  "edge_direction": "directed (pre->post), retained from source",
+  "weight_transform": "log1p(|W|)*sign(W); signed=False so sign retained as-is",
+  "communities": "7 algorithmic (greedy modularity, abs-weight undirected, native graph); NOT anatomical"
+ },
+ "raw_source_loadable": "NOT_LOADABLE: ArrowInvalid: Not an Arrow file",
+ "raw_source_note": "The cached raw source (ARROW1/Feather, 151.8M rows) is not loadable in this environment (pyarrow 26 rejects it; annotations file not cached). A full re-extraction from raw was therefore NOT re-executed. The FIXED matrix is hash-verified against the manuscript and internally consistent; the extraction PROCESS is documented from the archived script + embedded metadata but not independently re-run."
+}

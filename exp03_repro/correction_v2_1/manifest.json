@@ -1,0 +1,104 @@
+{
+  "manifest_id": "exp03-repro-freerun-correction_v2_1",
+  "ts": "2026-10-23",
+  "note": "Fixed NPZ keys + collision detection. 405 arrays (3 ESN x 2ver x 3seg x 5 + 2 base x 3seg x 5 + 19 surr x 3seg x 5). surr_7000 v1 in section 1, v2 in section 3 (15 arrays). All 75 metrics cross-check vs v2 summary. Model hashes verified unchanged. seed=7 only. NOT final official assessment.",
+  "files": [
+    {
+      "path": "results/full_set_seed7_v2.json",
+      "sha256": "a4b0839ca88fafab7d781cba841debdb5b3befb74126c0b528443818cf396777",
+      "bytes": 13757
+    },
+    {
+      "path": "results/per_sample_fixed.npz",
+      "sha256": "c7a6617430fea05167fe63d0f8069dcfaa1222d5f99b78172887810d7e4e23d4",
+      "bytes": 51854712
+    },
+    {
+      "path": "results/reinfer_fixed.json",
+      "sha256": "a6ef4d539db79376ef4631ed87521ce21c3746951b5e4f9b6221770449cc32b2",
+      "bytes": 47295
+    },
+    {
+      "path": "results/scale_regression.json",
+      "sha256": "c77fc4e78087cdf47ddd268e11032f588d1ad1cfccfdbe877292932fbe8fb866",
+      "bytes": 787
+    },
+    {
+      "path": "results/seed7_reinfer_v2.json",
+      "sha256": "fdecbd01c5b2dd63edf86d40c19e89ba3493eca449d1ba0dc3eb0648776a05c1",
+      "bytes": 5395
+    },
+    {
+      "path": "scripts/reinfer_fixed.py",
+      "sha256": "838eb4b69158aa86b327bbff8dd82c9cd35dfc1b5f67aea4c4a01ffd156cb147",
+      "bytes": 11903
+    },
+    {
+      "path": "docs/CHANGELOG_v2.md",
+      "sha256": "2eebd96815faf3ef7349fca24b84f516752eb29509a04c8acd32adb79eeb4c87",
+      "bytes": 2467
+    },
+    {
+      "path": "src/__init__.py",
+      "sha256": "275e0d0c008343c840e0aff9d45d83a9286eab58b76e14f2de8e75b985b4ae2b",
+      "bytes": 126
+    },
+    {
+      "path": "src/arx.py",
+      "sha256": "506f9cc1ee65977e5e46d9419524e3d57be621b32ddbe810bb45e7be2e5948fb",
+      "bytes": 7061
+    },
+    {
+      "path": "src/esn.py",
+      "sha256": "2d19f80c16548bec0cbf078a964d0c97cd02ad3f792e029951ccbbcc464cecb5",
+      "bytes": 8919
+    },
+    {
+      "path": "src/esn_v1.py",
+      "sha256": "854eef8f58af7c7ecc81e355524a02554c7dc20c3238a32e0ea1db8a751f8429",
+      "bytes": 9484
+    },
+    {
+      "path": "src/features.py",
+      "sha256": "4723b189d3b5478567717a72eb27c638cefcde04daa0ee9c168cd1eb7c1a726a",
+      "bytes": 2492
+    },
+    {
+      "path": "src/graph.py",
+      "sha256": "c3d3aa9438bddc5b885e9ee257d4b6ea1b9b0617f51575c5dcf353623b981ebb",
+      "bytes": 19713
+    },
+    {
+      "path": "src/preprocessing.py",
+      "sha256": "4867313cee1440fecd738d9c00b90c41203e776c0f37ed7b1831c3cf11229014",
+      "bytes": 2759
+    },
+    {
+      "path": "src/scorer.py",
+      "sha256": "688a4edcd5f748c6ae45790310fca6d8fc2a3d2e3f57a4a225e17a56dc5cf7c1",
+      "bytes": 1838
+    },
+    {
+      "path": "src/surrogates_exp03m.py",
+      "sha256": "b85b5edcb85cb89a6c79baa2de56a047962da85105124f78a543f852b36d0e24",
+      "bytes": 5929
+    },
+    {
+      "path": "tests/test_acceptance.py",
+      "sha256": "49cf61faf912c849ec28b5dfac6b96f1a9fdf6703650347f23cc65cc6df5748d",
+      "bytes": 10657
+    },
+    {
+      "path": "tests/test_scale_regression.py",
+      "sha256": "0b9d4c7a26a11d4c298e511361ab9fbf971cb0de286759dc1c807da3e530c39e",
+      "bytes": 6362
+    }
+  ],
+  "excluded_from_core": [
+    {
+      "path": "results/per_sample_fixed.npz",
+      "bytes": 49335838,
+      "note": "405 per-sample arrays. Delivered as correction_v2_1_data.zip (47MB). Path: /home/user/exp03_repro/correction_v2_1/results/per_sample_fixed.npz"
+    }
+  ]
+}

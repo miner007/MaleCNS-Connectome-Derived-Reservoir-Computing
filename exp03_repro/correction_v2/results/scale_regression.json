@@ -1,0 +1,29 @@
+{
+  "target": {
+    "mean": 4.99935199919108,
+    "std": 0.20142007156233788,
+    "note": "non-zero mean, non-unit std"
+  },
+  "v2_fixed": {
+    "pred_mean": 5.001465120101755,
+    "pred_std": 0.1996785137927513,
+    "rmse": 0.0023241325417089104,
+    "nrmse": 0.01163446007849774
+  },
+  "v1_old": {
+    "pred_mean": 6.007532508503864,
+    "pred_std": 0.0402622512950213,
+    "rmse": 1.0187909825086139,
+    "nrmse": 5.100003034084497
+  },
+  "pass": [
+    "T1a v2 pred mean near true mean",
+    "T1b v2 pred std in [0.1, 10]\u00d7 true std",
+    "T1c v2 RMSE finite and < 2\u00d7 true std",
+    "T2a v1 pred mean NOT near true mean (bug confirmed)",
+    "T2b v1 RMSE > v2 RMSE (bug makes it worse)",
+    "T3 save/load \u2192 identical predictions"
+  ],
+  "fail": [],
+  "all_pass": true
+}

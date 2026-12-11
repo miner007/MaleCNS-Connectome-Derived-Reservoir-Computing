@@ -1,0 +1,1004 @@
+[
+  {
+    "id": "N001",
+    "title": "NARMA-10 against degree+strength+community matched null",
+    "family": "benchmark_generalization",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 10
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_random",
+      "swap_factor": 8
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Benchmark breadth; not a standalone exact-wiring claim.",
+    "notes": ""
+  },
+  {
+    "id": "N002",
+    "title": "Mixed temporal-pattern classification against degree+strength null",
+    "family": "benchmark_generalization",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "mixed_temporal",
+      "params": {
+        "n_samples": 2000,
+        "length": 80,
+        "noise": 0.12
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_random",
+      "swap_factor": 8
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Cross-task temporal classification breadth; not a standalone exact-wiring claim.",
+    "notes": ""
+  },
+  {
+    "id": "N003",
+    "title": "Nonlinear delayed-memory reconstruction against strongest null",
+    "family": "benchmark_generalization",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "nonlinear_memory",
+      "params": {
+        "delay": 20
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_random",
+      "swap_factor": 8
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Nonlinear temporal memory without relying on conventional MC.",
+    "notes": ""
+  },
+  {
+    "id": "N004",
+    "title": "Mackey-Glass 10-step prediction against strongest null",
+    "family": "benchmark_generalization",
+    "role": "co_primary_exploratory",
+    "primary": true,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "mackey_glass",
+      "params": {
+        "horizon": 10
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_random",
+      "swap_factor": 8
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Primary exploratory chaotic-prediction endpoint.",
+    "notes": ""
+  },
+  {
+    "id": "N005",
+    "title": "Lorenz-63 10-step prediction against strongest null",
+    "family": "benchmark_generalization",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "lorenz",
+      "params": {
+        "horizon": 10
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_random",
+      "swap_factor": 8
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Cross-system chaotic-prediction generalization.",
+    "notes": ""
+  },
+  {
+    "id": "N006",
+    "title": "Nonlinear channel equalization 20 dB against strongest null",
+    "family": "benchmark_generalization",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "channel_equalization",
+      "params": {
+        "snr_db": 20
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_random",
+      "swap_factor": 8
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Negative results are informative: advantage need not be universal.",
+    "notes": ""
+  },
+  {
+    "id": "N007",
+    "title": "Temporal XOR delay-25 against strongest null",
+    "family": "benchmark_generalization",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "temporal_xor",
+      "params": {
+        "delay": 25
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_random",
+      "swap_factor": 8
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Nonlinear temporal classification.",
+    "notes": ""
+  },
+  {
+    "id": "N008",
+    "title": "OOD early looming discrimination against strongest null",
+    "family": "benchmark_generalization",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "looming",
+      "params": {
+        "observe_frac": 0.35,
+        "n_samples": 2400,
+        "noise": 0.02,
+        "ood": true
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_random",
+      "swap_factor": 8
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Naturalistic/OOD generalization endpoint.",
+    "notes": ""
+  },
+  {
+    "id": "N009",
+    "title": "Low-data NARMA-20 sample efficiency",
+    "family": "generalization_robustness",
+    "role": "mechanistic_primary",
+    "primary": true,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20,
+        "train_profile": "low"
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_random",
+      "swap_factor": 8
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Structural-regularization claim requires benefit to increase or persist under low data.",
+    "notes": ""
+  },
+  {
+    "id": "N010",
+    "title": "Very-low-data NARMA-20 boundary",
+    "family": "generalization_robustness",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20,
+        "train_profile": "very_low"
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_random",
+      "swap_factor": 8
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Boundary condition for sample efficiency.",
+    "notes": ""
+  },
+  {
+    "id": "N011",
+    "title": "Weak-readout-regularization NARMA-20 stress",
+    "family": "generalization_robustness",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20,
+        "ridge_profile": "weak"
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_random",
+      "swap_factor": 8
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Overfitting-resilience mechanism.",
+    "notes": ""
+  },
+  {
+    "id": "N012",
+    "title": "Input-noise NARMA-20 robustness",
+    "family": "generalization_robustness",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20,
+        "input_noise": 0.05
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_random",
+      "swap_factor": 8
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Noise robustness; predeclared noise level.",
+    "notes": ""
+  },
+  {
+    "id": "N013",
+    "title": "Weak null: exact edge-count matched random",
+    "family": "null_model_ladder",
+    "role": "null_ladder",
+    "primary": true,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "edge_random"
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Only establishes advantage beyond density/edge count; never sufficient for exact-wiring claim.",
+    "notes": ""
+  },
+  {
+    "id": "N014",
+    "title": "Directed degree-preserving null",
+    "family": "null_model_ladder",
+    "role": "null_ladder",
+    "primary": true,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "degree_random",
+      "swap_factor": 8
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Controls exact directed in/out degree sequence.",
+    "notes": ""
+  },
+  {
+    "id": "N015",
+    "title": "Directed degree+strength matched null",
+    "family": "null_model_ladder",
+    "role": "null_ladder",
+    "primary": true,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_random",
+      "swap_factor": 8
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Controls degree and node-wise absolute in/out strength.",
+    "notes": ""
+  },
+  {
+    "id": "N016",
+    "title": "Directed degree+community matched null",
+    "family": "null_model_ladder",
+    "role": "null_ladder",
+    "primary": true,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "degree_block_random",
+      "swap_factor": 2
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Controls directed degree and mesoscale community-pair edge counts.",
+    "notes": ""
+  },
+  {
+    "id": "N017",
+    "title": "Strongest null: degree+strength+community matched",
+    "family": "null_model_ladder",
+    "role": "headline_gate",
+    "primary": true,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_block_random",
+      "swap_factor": 2
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Headline exact-wiring claim requires benefit beyond this null and N039 replication.",
+    "notes": ""
+  },
+  {
+    "id": "N018",
+    "title": "Native weight placement vs global weight shuffle",
+    "family": "weight_attribution",
+    "role": "mechanism_primary",
+    "primary": true,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "weight_shuffle"
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Tests edge-specific synaptic-strength placement on fixed topology.",
+    "notes": ""
+  },
+  {
+    "id": "N019",
+    "title": "Native target allocation vs within-source weight shuffle",
+    "family": "weight_attribution",
+    "role": "mechanism_primary",
+    "primary": true,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "row_weight_shuffle"
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Preserves each source neuron outgoing weight multiset/strength while randomizing target-specific weight allocation.",
+    "notes": ""
+  },
+  {
+    "id": "N020",
+    "title": "Mackey-Glass exact-wiring transfer against strongest null",
+    "family": "null_model_ladder",
+    "role": "cross_task_gate",
+    "primary": true,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "mackey_glass",
+      "params": {
+        "horizon": 10
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_block_random",
+      "swap_factor": 2
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Exact-wiring effect should transfer beyond NARMA if generalized.",
+    "notes": ""
+  },
+  {
+    "id": "N021",
+    "title": "Topology \u00d7 dynamics: spectral radius 0.4",
+    "family": "dynamics_interaction",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_block_random",
+      "swap_factor": 2,
+      "reservoir": {
+        "spectral_radius": 0.4
+      }
+    },
+    "treatment": {
+      "kind": "fruitfly",
+      "reservoir": {
+        "spectral_radius": 0.4
+      }
+    },
+    "claim_gate": "Mechanistic interaction; do not select a favorable radius post hoc.",
+    "notes": ""
+  },
+  {
+    "id": "N022",
+    "title": "Topology \u00d7 dynamics: spectral radius 0.7",
+    "family": "dynamics_interaction",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_block_random",
+      "swap_factor": 2,
+      "reservoir": {
+        "spectral_radius": 0.7
+      }
+    },
+    "treatment": {
+      "kind": "fruitfly",
+      "reservoir": {
+        "spectral_radius": 0.7
+      }
+    },
+    "claim_gate": "Mechanistic interaction; do not select a favorable radius post hoc.",
+    "notes": ""
+  },
+  {
+    "id": "N023",
+    "title": "Topology \u00d7 dynamics: spectral radius 1.0",
+    "family": "dynamics_interaction",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_block_random",
+      "swap_factor": 2,
+      "reservoir": {
+        "spectral_radius": 1.0
+      }
+    },
+    "treatment": {
+      "kind": "fruitfly",
+      "reservoir": {
+        "spectral_radius": 1.0
+      }
+    },
+    "claim_gate": "Mechanistic interaction; do not select a favorable radius post hoc.",
+    "notes": ""
+  },
+  {
+    "id": "N024",
+    "title": "Topology \u00d7 dynamics: spectral radius 1.3",
+    "family": "dynamics_interaction",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_block_random",
+      "swap_factor": 2,
+      "reservoir": {
+        "spectral_radius": 1.3
+      }
+    },
+    "treatment": {
+      "kind": "fruitfly",
+      "reservoir": {
+        "spectral_radius": 1.3
+      }
+    },
+    "claim_gate": "Mechanistic interaction; do not select a favorable radius post hoc.",
+    "notes": ""
+  },
+  {
+    "id": "N025",
+    "title": "Topology \u00d7 dynamics: low leak 0.2",
+    "family": "dynamics_interaction",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_block_random",
+      "swap_factor": 2,
+      "reservoir": {
+        "leak": 0.2
+      }
+    },
+    "treatment": {
+      "kind": "fruitfly",
+      "reservoir": {
+        "leak": 0.2
+      }
+    },
+    "claim_gate": "Mechanistic interaction.",
+    "notes": ""
+  },
+  {
+    "id": "N026",
+    "title": "Topology \u00d7 dynamics: high leak 0.8",
+    "family": "dynamics_interaction",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_block_random",
+      "swap_factor": 2,
+      "reservoir": {
+        "leak": 0.8
+      }
+    },
+    "treatment": {
+      "kind": "fruitfly",
+      "reservoir": {
+        "leak": 0.8
+      }
+    },
+    "claim_gate": "Mechanistic interaction.",
+    "notes": ""
+  },
+  {
+    "id": "N027",
+    "title": "Strength-matched degree-preserving rewiring dose 10%",
+    "family": "rewiring_causality",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "rewired_strength_matched",
+      "intensity": 0.1
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Dose-response evidence requires realized rewiring/overlap reporting; no monotonicity may be assumed.",
+    "notes": ""
+  },
+  {
+    "id": "N028",
+    "title": "Strength-matched degree-preserving rewiring dose 25%",
+    "family": "rewiring_causality",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "rewired_strength_matched",
+      "intensity": 0.25
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Dose-response evidence requires realized rewiring/overlap reporting; no monotonicity may be assumed.",
+    "notes": ""
+  },
+  {
+    "id": "N029",
+    "title": "Strength-matched degree-preserving rewiring dose 50%",
+    "family": "rewiring_causality",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "rewired_strength_matched",
+      "intensity": 0.5
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Dose-response evidence requires realized rewiring/overlap reporting; no monotonicity may be assumed.",
+    "notes": ""
+  },
+  {
+    "id": "N030",
+    "title": "Strength-matched degree-preserving rewiring dose 75%",
+    "family": "rewiring_causality",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "rewired_strength_matched",
+      "intensity": 0.75
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Dose-response evidence requires realized rewiring/overlap reporting; no monotonicity may be assumed.",
+    "notes": ""
+  },
+  {
+    "id": "N031",
+    "title": "Inter-community edge lesion vs equal-count random-edge lesion",
+    "family": "causal_perturbation",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "edge_lesion",
+      "mode": "intercommunity",
+      "fraction": 0.1
+    },
+    "treatment": {
+      "kind": "edge_lesion",
+      "mode": "random",
+      "fraction": 0.1
+    },
+    "claim_gate": "Mesoscale bridge importance; identical edge-count lesion budget.",
+    "notes": ""
+  },
+  {
+    "id": "N032",
+    "title": "Strong-edge lesion vs equal-count random-edge lesion",
+    "family": "causal_perturbation",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "edge_lesion",
+      "mode": "strong",
+      "fraction": 0.1
+    },
+    "treatment": {
+      "kind": "edge_lesion",
+      "mode": "random",
+      "fraction": 0.1
+    },
+    "claim_gate": "Strong-edge criticality; identical edge-count lesion budget.",
+    "notes": ""
+  },
+  {
+    "id": "N033",
+    "title": "Weak-edge lesion vs equal-count random-edge lesion",
+    "family": "causal_perturbation",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "edge_lesion",
+      "mode": "weak",
+      "fraction": 0.1
+    },
+    "treatment": {
+      "kind": "edge_lesion",
+      "mode": "random",
+      "fraction": 0.1
+    },
+    "claim_gate": "Tests whether weak edges are redundant or collectively important.",
+    "notes": ""
+  },
+  {
+    "id": "N034",
+    "title": "Reciprocal-edge lesion vs equal-count random-edge lesion",
+    "family": "causal_perturbation",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "edge_lesion",
+      "mode": "reciprocal",
+      "fraction": 0.1
+    },
+    "treatment": {
+      "kind": "edge_lesion",
+      "mode": "random",
+      "fraction": 0.1
+    },
+    "claim_gate": "Reciprocal motif contribution; equal-count control.",
+    "notes": ""
+  },
+  {
+    "id": "N035",
+    "title": "Top-strength subgraph 512-node sensitivity",
+    "family": "scale_selection",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_block_random",
+      "swap_factor": 2,
+      "n_nodes": 512,
+      "node_selection": "top_strength"
+    },
+    "treatment": {
+      "kind": "fruitfly",
+      "n_nodes": 512,
+      "node_selection": "top_strength"
+    },
+    "claim_gate": "Scale sensitivity; not independent evidence of exact wiring.",
+    "notes": ""
+  },
+  {
+    "id": "N036",
+    "title": "Top-strength subgraph 1024-node sensitivity",
+    "family": "scale_selection",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_block_random",
+      "swap_factor": 2,
+      "n_nodes": 1024,
+      "node_selection": "top_strength"
+    },
+    "treatment": {
+      "kind": "fruitfly",
+      "n_nodes": 1024,
+      "node_selection": "top_strength"
+    },
+    "claim_gate": "Scale sensitivity.",
+    "notes": ""
+  },
+  {
+    "id": "N037",
+    "title": "Random-node subgraph 512-node sensitivity",
+    "family": "scale_selection",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_block_random",
+      "swap_factor": 2,
+      "n_nodes": 512,
+      "node_selection": "random"
+    },
+    "treatment": {
+      "kind": "fruitfly",
+      "n_nodes": 512,
+      "node_selection": "random"
+    },
+    "claim_gate": "Selection-policy robustness.",
+    "notes": ""
+  },
+  {
+    "id": "N038",
+    "title": "Random-node subgraph 1024-node sensitivity",
+    "family": "scale_selection",
+    "role": "secondary",
+    "primary": false,
+    "confirmatory": false,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_block_random",
+      "swap_factor": 2,
+      "n_nodes": 1024,
+      "node_selection": "random"
+    },
+    "treatment": {
+      "kind": "fruitfly",
+      "n_nodes": 1024,
+      "node_selection": "random"
+    },
+    "claim_gate": "Selection-policy robustness.",
+    "notes": ""
+  },
+  {
+    "id": "N039",
+    "title": "LOCKED confirmation: NARMA-20 vs strongest matched null",
+    "family": "confirmatory",
+    "role": "confirmatory_headline",
+    "primary": true,
+    "confirmatory": true,
+    "benchmark": {
+      "name": "narma",
+      "params": {
+        "order": 20,
+        "locked_holdout": true
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_block_random",
+      "swap_factor": 2
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Fresh exact seed range, unmodified preregistered code/config/graph, 50/50 seeds required.",
+    "notes": "",
+    "practical_seoi": {
+      "metric": "absolute_NRMSE_benefit",
+      "value": 0.01,
+      "interpretation": "Predeclared practical-effect threshold; statistical confirmation still uses paired inference."
+    }
+  },
+  {
+    "id": "N040",
+    "title": "LOCKED confirmation: Mackey-Glass-10 vs strongest matched null",
+    "family": "confirmatory",
+    "role": "confirmatory_headline",
+    "primary": true,
+    "confirmatory": true,
+    "benchmark": {
+      "name": "mackey_glass",
+      "params": {
+        "horizon": 10,
+        "locked_holdout": true
+      }
+    },
+    "baseline": {
+      "kind": "degree_strength_block_random",
+      "swap_factor": 2
+    },
+    "treatment": {
+      "kind": "fruitfly"
+    },
+    "claim_gate": "Fresh exact seed range, unmodified preregistered code/config/graph, 50/50 seeds required.",
+    "notes": "",
+    "practical_seoi": {
+      "metric": "absolute_NRMSE_benefit",
+      "value": 0.01,
+      "interpretation": "Predeclared practical-effect threshold; statistical confirmation still uses paired inference."
+    }
+  }
+]

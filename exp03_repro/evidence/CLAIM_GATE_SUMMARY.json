@@ -1,0 +1,314 @@
+{
+  "schema": "exp03d-q1-v3-accounting-fixed-claim-gates",
+  "classification": "REPLICATED_EXACT_WIRING_ADVANTAGE_ACROSS_TWO_TASKS",
+  "execution_accounting": {
+    "total_catalog": 40,
+    "by_status": {
+      "BLOCKED_WITH_REASON": [],
+      "COMPLETED": [
+        "N001",
+        "N002",
+        "N003",
+        "N004",
+        "N005",
+        "N006",
+        "N007",
+        "N008",
+        "N009",
+        "N010",
+        "N011",
+        "N012",
+        "N013",
+        "N014",
+        "N015",
+        "N016",
+        "N017",
+        "N018",
+        "N019",
+        "N020",
+        "N021",
+        "N022",
+        "N023",
+        "N024",
+        "N025",
+        "N026",
+        "N027",
+        "N028",
+        "N029",
+        "N030",
+        "N031",
+        "N032",
+        "N033",
+        "N034",
+        "N035",
+        "N036",
+        "N037",
+        "N038",
+        "N039",
+        "N040"
+      ],
+      "EXCLUDED_BY_PREREGISTRATION": [],
+      "FAILED": [],
+      "PENDING": [],
+      "RUNNING": []
+    },
+    "terminal_count": 40,
+    "all_40_terminally_accounted": true,
+    "all_40_justifiably_accounted": true,
+    "unaccounted_ids": [],
+    "failed_ids": [],
+    "blocked_ids": [],
+    "excluded_ids": [],
+    "primary_ids": [
+      "N004",
+      "N009",
+      "N013",
+      "N014",
+      "N015",
+      "N016",
+      "N017",
+      "N018",
+      "N019",
+      "N020",
+      "N039",
+      "N040"
+    ],
+    "primary_completed_ids": [
+      "N004",
+      "N009",
+      "N013",
+      "N014",
+      "N015",
+      "N016",
+      "N017",
+      "N018",
+      "N019",
+      "N020",
+      "N039",
+      "N040"
+    ],
+    "primary_required_complete": true,
+    "secondary_ids": [
+      "N001",
+      "N002",
+      "N003",
+      "N005",
+      "N006",
+      "N007",
+      "N008",
+      "N010",
+      "N011",
+      "N012",
+      "N021",
+      "N022",
+      "N023",
+      "N024",
+      "N025",
+      "N026",
+      "N027",
+      "N028",
+      "N029",
+      "N030",
+      "N031",
+      "N032",
+      "N033",
+      "N034",
+      "N035",
+      "N036",
+      "N037",
+      "N038"
+    ],
+    "secondary_justifiably_accounted_ids": [
+      "N001",
+      "N002",
+      "N003",
+      "N005",
+      "N006",
+      "N007",
+      "N008",
+      "N010",
+      "N011",
+      "N012",
+      "N021",
+      "N022",
+      "N023",
+      "N024",
+      "N025",
+      "N026",
+      "N027",
+      "N028",
+      "N029",
+      "N030",
+      "N031",
+      "N032",
+      "N033",
+      "N034",
+      "N035",
+      "N036",
+      "N037",
+      "N038"
+    ],
+    "secondary_accounting_complete": true,
+    "confirmatory_ids": [
+      "N039",
+      "N040"
+    ],
+    "confirmatory_completed_ids": [
+      "N039",
+      "N040"
+    ],
+    "confirmatory_required_complete": true,
+    "no_failed_experiments": true
+  },
+  "gates": {
+    "benchmark_primary_N002": {
+      "benefit": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_corrected": 1.0,
+      "n": 30,
+      "positive": false
+    },
+    "benchmark_primary_N004": {
+      "benefit": 0.0319605087034734,
+      "ci": [
+        0.029796403274064614,
+        0.03410831613979023
+      ],
+      "p_corrected": 0.00015999680006399873,
+      "n": 30,
+      "positive": true
+    },
+    "low_data_N009": {
+      "benefit": 0.028585930232868526,
+      "ci": [
+        0.021035029235724065,
+        0.04027411397149992
+      ],
+      "p_corrected": 7.999840003199936e-05,
+      "n": 30,
+      "positive": true
+    },
+    "exact_wiring_strongest_null_N017": {
+      "benefit": 0.004680154256217461,
+      "ci": [
+        0.002904048202152547,
+        0.007444683940209289
+      ],
+      "p_corrected": 0.00011999760004799905,
+      "n": 30,
+      "positive": true
+    },
+    "global_weight_placement_N018": {
+      "benefit": 0.003706088475111395,
+      "ci": [
+        0.0021803309581756324,
+        0.005564779739369253
+      ],
+      "p_corrected": 3.999920001599968e-05,
+      "n": 30,
+      "positive": true
+    },
+    "within_source_weight_targeting_N019": {
+      "benefit": 0.00018443984192044737,
+      "ci": [
+        -0.0012844605710285025,
+        0.001482952717212376
+      ],
+      "p_corrected": 0.8075238495230095,
+      "n": 30,
+      "positive": false
+    },
+    "cross_task_exact_wiring_N020": {
+      "benefit": 0.013241384123302195,
+      "ci": [
+        0.010952136010158289,
+        0.015660641668573942
+      ],
+      "p_corrected": 0.00011999760004799905,
+      "n": 30,
+      "positive": true
+    },
+    "confirmatory_N039": {
+      "benefit": 0.005562697295381041,
+      "ci": [
+        0.003685627815142726,
+        0.008072457355851019
+      ],
+      "p_corrected": 3.999920001599968e-05,
+      "n": 50,
+      "positive": true
+    },
+    "confirmatory_N040": {
+      "benefit": 0.010660747140870841,
+      "ci": [
+        0.008877854180082474,
+        0.012513567463411495
+      ],
+      "p_corrected": 3.999920001599968e-05,
+      "n": 50,
+      "positive": true
+    },
+    "rewiring_dose": {
+      "ids": [
+        "N027",
+        "N028",
+        "N029",
+        "N030"
+      ],
+      "benefits": [
+        0.001376767800509282,
+        0.007190940915265938,
+        0.016386698960145867,
+        0.015653063363005662
+      ],
+      "monotone_non_decreasing": false
+    },
+    "N039_practical": {
+      "threshold": 0.01,
+      "mean_benefit": 0.005562697295381041,
+      "ci_low": 0.003685627815142726,
+      "meets_mean_threshold": false,
+      "ci_exceeds_zero": true,
+      "equivalence_to_zero_within_margin": {
+        "n": 50,
+        "margin": 0.01,
+        "p_lower": 0.0,
+        "p_upper": 0.00014587018029582754,
+        "p_tost": 0.00014587018029582754,
+        "equivalent_005": true,
+        "ci90": [
+          0.0036557926273438355,
+          0.007469601963418246
+        ]
+      }
+    },
+    "N040_practical": {
+      "threshold": 0.01,
+      "mean_benefit": 0.010660747140870841,
+      "ci_low": 0.008877854180082474,
+      "meets_mean_threshold": true,
+      "ci_exceeds_zero": true,
+      "equivalence_to_zero_within_margin": {
+        "n": 50,
+        "margin": 0.01,
+        "p_lower": 0.0,
+        "p_upper": 0.7570232604811414,
+        "p_tost": 0.7570232604811414,
+        "equivalent_005": false,
+        "ci90": [
+          0.009082889219143828,
+          0.012238605062597854
+        ]
+      }
+    }
+  },
+  "rules": [
+    "Headline exact-wiring claim requires N017 exploratory support and a clean positive N039 locked replication.",
+    "Cross-task generality requires clean positive N040 as a second locked endpoint.",
+    "Weight-placement claims rely on N018/N019 and are separate from exact-topology claims.",
+    "A non-significant result is not equivalence unless a prespecified equivalence analysis is performed."
+  ]
+}

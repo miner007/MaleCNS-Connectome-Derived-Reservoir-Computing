@@ -1,0 +1,206 @@
+{
+ "package": "silverbox_memory_test",
+ "date": "2026-11-03",
+ "files": [
+  {
+   "path": "ASSET_REGISTER.csv",
+   "sha256": "bd5e61b1fc1f2fc6407ea7e636f87dd6f2c8f899f57c4371d11bf85dc8154d64",
+   "size_bytes": 6771
+  },
+  {
+   "path": "ONE_PAGE_RESULT.md",
+   "sha256": "01318a27d466cb7a2ac64f8976e00928b26dc06d1b802dd8348c5d383c3afab3",
+   "size_bytes": 4952
+  },
+  {
+   "path": "PAPER_INSERT_EN.md",
+   "sha256": "45e54b416c5935a4fda2e04dbefdb9a7e2516218429aa236052ee41e1a686bb7",
+   "size_bytes": 5161
+  },
+  {
+   "path": "PROTOCOL_LOCK.json",
+   "sha256": "1759acd4053cde1264514d2cd6a8a17e457ac59b18d968ad6d821966f898411c",
+   "size_bytes": 3448
+  },
+  {
+   "path": "PROTOCOL_LOCK.md",
+   "sha256": "9779c1f34f7dd6b5a877f3d21b86e9ae8a31c23e126827d9107813c473807e78",
+   "size_bytes": 6513
+  },
+  {
+   "path": "PROTOCOL_LOCK.sha256",
+   "sha256": "f8b3497d8045dfa7af4a10491b862db8d3b2a798b4062edcd49248a88bdc7321",
+   "size_bytes": 168
+  },
+  {
+   "path": "results/ANALYSIS.json",
+   "sha256": "07d691edf7601332f10c7a17c38b05c2f1f159ce0e350eccecfe3c792de768e4",
+   "size_bytes": 2430
+  },
+  {
+   "path": "results/EXPERIMENT_full.json",
+   "sha256": "624eb858384b20b9257b380117db50d8f9b5a89941d6dc8d8953d0d8cc0bcab4",
+   "size_bytes": 16226
+  },
+  {
+   "path": "results/EXPERIMENT_trial.json",
+   "sha256": "9904d69ab283e8683b0bd26b19a6fe17e2c942684addf26edfe36302b3d41fe6",
+   "size_bytes": 16082
+  },
+  {
+   "path": "results/H3_RETROFIT_MULTI_SEED.json",
+   "sha256": "5a016d43942c743f1fd293907b8bfe1738d622af7c9b86359dabc62cabeec1c7",
+   "size_bytes": 6754
+  },
+  {
+   "path": "results/LAG_SELECTION.csv",
+   "sha256": "fc13791beceb9c9e61830e7a4a5b11ce22296967578be78ffffa9e3eb74b363c",
+   "size_bytes": 3218
+  },
+  {
+   "path": "results/MATCHED_PAIRS.csv",
+   "sha256": "915a658b96142311ddd0fe17a4ccc05feb0bd53d7f708bb439f852b11d1dc1e7",
+   "size_bytes": 34706
+  },
+  {
+   "path": "results/REPLAY_CHECK.csv",
+   "sha256": "1429362b2a3679780747048918c7024d7b9382e8da885bcee39831958f95b099",
+   "size_bytes": 1211
+  },
+  {
+   "path": "results/REPLAY_CHECK.json",
+   "sha256": "d5d7f570f77d1ef4978a3d7a976dbc67190d8c3fbb06c3015aeee7b512f6e773",
+   "size_bytes": 5126
+  },
+  {
+   "path": "results/VOLTAGE_RMSE_BY_SEED_GRAPH.csv",
+   "sha256": "67be93c0470ac90e26752a7f20bf8a5e8db2d8c4579241e814e35085be3ea641",
+   "size_bytes": 38
+  },
+  {
+   "path": "results/memory_test_figure.png",
+   "sha256": "9eddaaea6ed32fca61c71081823e725c87dfeef80413b6aae442f9d9151b4a75",
+   "size_bytes": 120351
+  },
+  {
+   "path": "results/graph_cache/surr_7000.npz",
+   "sha256": "5011316b3b71aa929719af14b8a6b7f39d1f289d3b27b57bc2f579586cd69cf0",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7001.npz",
+   "sha256": "d0fd0cd9b353c967c84dc23683e840e99cf04ec52ba6a5af89c8bbbc2a2c5cd7",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7002.npz",
+   "sha256": "5f3daf16d8b242d512c0880ce2c57149544c32c9f802a08fce15c5240e9e8502",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7003.npz",
+   "sha256": "946a50350a9a27701b4b782296987df9bd95825ed346d3123009af4dcf8e3c10",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7004.npz",
+   "sha256": "7868199d5f1159e5ae816c752f8470775b4c56dffcef8b09d27a9099f5685a01",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7005.npz",
+   "sha256": "ab327380389ecfaaad53cfc6d170f100bbe814f9f8cc659947ccdfb64c0b475e",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7006.npz",
+   "sha256": "59bffe2362f6a74aa07ddbe57cdf1e45a12cd1b607f795ebc33c58e1cbed4203",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7007.npz",
+   "sha256": "270ce70983fda031ecc3f288922191c130f1241c7697783cb8bc2641b8268746",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7008.npz",
+   "sha256": "0541793b4e68dab73700dc1eb1160078f05479875dfc4842b1c0a82c47b010e6",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7009.npz",
+   "sha256": "c212db21bbcac4e5bf44ec44bd949e628389e43c7c78a32f9e71e7295e0cf953",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7010.npz",
+   "sha256": "acd0bc9ce630f3085b7b4d74c57a3d4ecf0b849ad72156aa824156fc457db90d",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7011.npz",
+   "sha256": "c3b2ac3488788bf318cb7694ec833ee84363940a3749128ed9ae5cc902cfd962",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7012.npz",
+   "sha256": "25eb15b7c6950a7ecb445fe0550027a9fad84baaa1498d0d4dd19337d4eb4ee6",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7013.npz",
+   "sha256": "6d7071ec19a9eb35c2f4a1b55b4ccc1071fae155c4493e9cb2271b5ef1f0bde6",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7014.npz",
+   "sha256": "c598830c7ab3d09355dd523ed51d5d0312b8f234156607abc65b39e09c1d8a6b",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7015.npz",
+   "sha256": "9e5655578187546cf2504b7d5de9fbb512fb1d6c1fb2dbe715bc992807508bc1",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7016.npz",
+   "sha256": "c364e97af706897c42ec4d4c55d33dd4d24cfb00d6cb3ba4cc8b2a0ad26888ff",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7017.npz",
+   "sha256": "919e0cf796c814d575a23641f44a084275b083e68af0100124bade5b07e5566b",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7018.npz",
+   "sha256": "664cb357a8ced21b4630c9275a9a128ab617acc4d98759691f52c800d01ab530",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "results/graph_cache/surr_7019.npz",
+   "sha256": "5cd261fe9dff3e965ba830dbb301f98535ea42889166351eb4a6cd741ed90e2d",
+   "size_bytes": 2448626
+  },
+  {
+   "path": "src/analyze_and_deliver.py",
+   "sha256": "1491abbfa15b50677b439209cf96be23b250c9e7ab1cdb83521a51d7c01698a9",
+   "size_bytes": 10701
+  },
+  {
+   "path": "src/replay_check.py",
+   "sha256": "1437a8d1168fd6e33a3677b55aa959faf910440747fb682eab1b55d3222b21a6",
+   "size_bytes": 7861
+  },
+  {
+   "path": "src/retrofit_h3.py",
+   "sha256": "05edc64deddd1af23a1a977950030cf95c0ba7970e5f519d3d1c81aa4d5351b8",
+   "size_bytes": 6072
+  },
+  {
+   "path": "src/run_experiment.py",
+   "sha256": "67d36b56b5d58c983c392e0ac323c902c823a88fb8efe4094cfafb42fb5ff58e",
+   "size_bytes": 22906
+  }
+ ]
+}

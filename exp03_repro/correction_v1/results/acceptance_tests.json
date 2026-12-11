@@ -1,0 +1,32 @@
+{
+  "pass": [
+    "T1a ARX recovers linear dynamics (beats zero)",
+    "T1b NARX beats zero on stable dynamics",
+    "T1c ESN recovers nonlinear dynamics (beats zero)",
+    "T2a ESN predictions unchanged by test-y perturbation",
+    "T2b ARX predictions unchanged by test-y perturbation",
+    "T2c NARX predictions unchanged by test-y perturbation",
+    "T3a ARX features use y[t-1], u[t], u[t-1] correctly",
+    "T3b ARX row 0 zero-padded",
+    "T3c NARX features use tanh(y\u00b2) consistently",
+    "T3d sample_id sequential from 0",
+    "T3e init_flag correct",
+    "T4a ESN save/load \u2192 identical predictions",
+    "T4b ARX save/load \u2192 identical predictions",
+    "T4c NARX save/load \u2192 identical predictions",
+    "T5a ESN has trained Ridge readout",
+    "T5b Readout coefficients non-zero",
+    "T5c Prediction = readout(states), not h[0]",
+    "T5d h[0] \u2260 prediction (different dimensionality)"
+  ],
+  "fail": [],
+  "all_pass": true,
+  "n_pass": 18,
+  "n_fail": 0,
+  "metrics": {
+    "arx_rmse": 0.00015739527035557314,
+    "narx_rmse": 0.015708900612138657,
+    "esn_rmse": 0.01957632674141186,
+    "zero_rmse": 0.21922535557049716
+  }
+}

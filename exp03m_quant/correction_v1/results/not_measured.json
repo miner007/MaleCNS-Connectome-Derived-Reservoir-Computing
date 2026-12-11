@@ -1,0 +1,10 @@
+{
+ "not_measured": [
+  "end-to-end streaming latency (quantize+feature-assembly+forward)",
+  "deployment real-time margin on target hardware",
+  "persistence inference latency (identity, but not timed as a deployment op)",
+  "communication energy",
+  "hardware energy"
+ ],
+ "note": "These were NOT measured in this round; any prior claim of them is retracted."
+}

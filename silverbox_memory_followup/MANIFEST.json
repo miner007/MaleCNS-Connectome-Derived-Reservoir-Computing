@@ -1,0 +1,71 @@
+{
+ "package": "silverbox_memory_followup",
+ "date": "2026-11-03",
+ "files": [
+  {
+   "path": "ONE_PAGE_DECISION.md",
+   "sha256": "c4b7b5339585ce0d1d97581066a204eeac21ea12fc80333c16174e1f5c734e40",
+   "size_bytes": 6068
+  },
+  {
+   "path": "PAPER_RESULTS_LIMITATIONS.md",
+   "sha256": "8cf9d76c98511f634b6e96d8f7cb465439ab77af12a913c3e8eb2d83f0b793b6",
+   "size_bytes": 4049
+  },
+  {
+   "path": "results/ASSET_INVENTORY.csv",
+   "sha256": "f5683449d2569e11d092078e2e1f8fb032888b2ef627e3160ce7724c8cea678f",
+   "size_bytes": 11807
+  },
+  {
+   "path": "results/CONFIG_COMPARISON.csv",
+   "sha256": "c2aa5c6e577cec8463bb437dfa7c0b62fb9a1992d4bec499d7e141d282a8bdfb",
+   "size_bytes": 708
+  },
+  {
+   "path": "results/FOLLOWUP_RESULTS.json",
+   "sha256": "0bae584db4ee0fd0ef4652480369bff78be9b32394924c3ae091cdf73e532348",
+   "size_bytes": 1080157
+  },
+  {
+   "path": "results/H1_BY_SEED_GRAPH_LAG.csv",
+   "sha256": "57ffcfd59489c5abf007035c90e1763ef4fbb39c2a5761a70c41f29094a79e33",
+   "size_bytes": 381949
+  },
+  {
+   "path": "results/H2_BY_SEED_GRAPH.csv",
+   "sha256": "98e7d6c6ce78396ea9fa0efb22e0add2979aafb1223678fb1b09f90812b86a28",
+   "size_bytes": 4202
+  },
+  {
+   "path": "results/H3_BY_SEED_GRAPH.csv",
+   "sha256": "5f70381ca171ffe3a9c24d743d68d3dc0fd765a1d9787dc16e8943517f46ede3",
+   "size_bytes": 4202
+  },
+  {
+   "path": "results/PAIRED_RESULTS_10ROW.csv",
+   "sha256": "9eaba6dbd3fb39d4ed10e9c98b8d43615ddff391efd54c1764ea3d5219b9240a",
+   "size_bytes": 409
+  },
+  {
+   "path": "results/followup_checkpoint.json",
+   "sha256": "0ab85cdb279b8f09d8b75d0c78c647662d39b9f693598e452927dd85904cd8bb",
+   "size_bytes": 854717
+  },
+  {
+   "path": "results/followup_run.log",
+   "sha256": "fac534743cc9028e78f7541bc6a2ddfee87e2460f061084f2c6d5335179586a8",
+   "size_bytes": 1353
+  },
+  {
+   "path": "src/run_followup.py",
+   "sha256": "ddccd37102abd8096a477285ef9d3296c465d1b4d97bd9bf44dcbc0902c95800",
+   "size_bytes": 7135
+  }
+ ],
+ "referenced_original_package": {
+  "path": "/home/user/silverbox_memory_test",
+  "zip": "/home/user/silverbox_memory_test/silverbox_memory_test.zip",
+  "sha256": "03ae1a62302b138975d8b4b4f865ecdb030390b13a8b9be1cfa1a9347431b5c4"
+ }
+}

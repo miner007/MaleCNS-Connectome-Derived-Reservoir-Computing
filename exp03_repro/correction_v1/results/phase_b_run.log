@@ -1,0 +1,125 @@
+Phase B correction_v1 starting: 2026-10-18 03:11:47
+Data: 131072 samples, SHA256 dadc6775c925440c... VERIFIED
+Segments: {'train': (40650, 105711), 'test_multisine': (105711, 127399), 'test_arrow_full': (100, 40574), 'test_arrow_noex': (100, 32099)}
+MaleCNS: 2048 nodes, 203285 edges
+Surrogates: 20 in 321s
+Train: 65061 samples
+Fitting ARX...
+Fitting NARX...
+Running ARX free-run...
+Running NARX free-run...
+  malecns s7: 13.7s
+  malecns s21: 13.7s
+  malecns s42: 13.7s
+  malecns s99: 13.6s
+  malecns s123: 13.7s
+  random_esn s7: 13.0s
+  random_esn s21: 13.1s
+  random_esn s42: 13.1s
+  random_esn s99: 13.0s
+  random_esn s123: 13.1s
+  surr_7000 s7: 13.6s
+  surr_7000 s21: 13.6s
+  surr_7000 s42: 13.7s
+  surr_7000 s99: 13.6s
+  surr_7000 s123: 13.6s
+  surr_7001 s7: 13.7s
+  surr_7001 s21: 13.7s
+  surr_7001 s42: 13.6s
+  surr_7001 s99: 13.7s
+  surr_7001 s123: 13.7s
+  surr_7002 s7: 13.6s
+  surr_7002 s21: 13.6s
+  surr_7002 s42: 13.6s
+  surr_7002 s99: 13.7s
+  surr_7002 s123: 13.7s
+  surr_7003 s7: 13.7s
+  surr_7003 s21: 13.7s
+  surr_7003 s42: 13.8s
+  surr_7003 s99: 13.7s
+  surr_7003 s123: 13.8s
+  surr_7004 s7: 13.7s
+  surr_7004 s21: 13.7s
+  surr_7004 s42: 13.7s
+  surr_7004 s99: 13.8s
+  surr_7004 s123: 13.7s
+  surr_7005 s7: 13.7s
+  surr_7005 s21: 13.6s
+  surr_7005 s42: 13.6s
+  surr_7005 s99: 13.7s
+  surr_7005 s123: 13.7s
+  surr_7006 s7: 13.6s
+  surr_7006 s21: 13.7s
+  surr_7006 s42: 13.7s
+  surr_7006 s99: 13.7s
+  surr_7006 s123: 13.7s
+  surr_7007 s7: 13.7s
+  surr_7007 s21: 13.7s
+  surr_7007 s42: 13.7s
+  surr_7007 s99: 13.6s
+  surr_7007 s123: 13.7s
+  surr_7008 s7: 13.7s
+  surr_7008 s21: 13.6s
+  surr_7008 s42: 13.5s
+  surr_7008 s99: 13.6s
+  surr_7008 s123: 13.7s
+  surr_7009 s7: 13.6s
+  surr_7009 s21: 13.6s
+  surr_7009 s42: 13.7s
+  surr_7009 s99: 13.6s
+  surr_7009 s123: 13.5s
+  surr_7010 s7: 13.6s
+  surr_7010 s21: 13.7s
+  surr_7010 s42: 13.6s
+  surr_7010 s99: 13.6s
+  surr_7010 s123: 13.6s
+  surr_7011 s7: 13.7s
+  surr_7011 s21: 13.7s
+  surr_7011 s42: 13.7s
+  surr_7011 s99: 13.6s
+  surr_7011 s123: 13.7s
+  surr_7012 s7: 13.6s
+  surr_7012 s21: 13.7s
+  surr_7012 s42: 13.7s
+  surr_7012 s99: 13.8s
+  surr_7012 s123: 13.7s
+  surr_7013 s7: 13.7s
+  surr_7013 s21: 13.7s
+  surr_7013 s42: 13.6s
+  surr_7013 s99: 13.6s
+  surr_7013 s123: 13.6s
+  surr_7014 s7: 13.7s
+  surr_7014 s21: 13.7s
+  surr_7014 s42: 13.6s
+  surr_7014 s99: 13.7s
+  surr_7014 s123: 13.7s
+  surr_7015 s7: 13.6s
+  surr_7015 s21: 13.7s
+  surr_7015 s42: 13.7s
+  surr_7015 s99: 13.7s
+  surr_7015 s123: 13.7s
+  surr_7016 s7: 13.6s
+  surr_7016 s21: 13.6s
+  surr_7016 s42: 13.7s
+  surr_7016 s99: 13.6s
+  surr_7016 s123: 13.6s
+  surr_7017 s7: 13.7s
+  surr_7017 s21: 13.6s
+  surr_7017 s42: 13.6s
+  surr_7017 s99: 13.6s
+  surr_7017 s123: 13.6s
+  surr_7018 s7: 13.6s
+  surr_7018 s21: 13.6s
+  surr_7018 s42: 13.6s
+  surr_7018 s99: 13.6s
+  surr_7018 s123: 13.6s
+  surr_7019 s7: 13.7s
+  surr_7019 s21: 13.7s
+  surr_7019 s42: 13.7s
+  surr_7019 s99: 13.7s
+  surr_7019 s123: 13.7s
+Evaluation done: 112 (method,seed) in 1500s
+Per-sample predictions saved (336 arrays)
+
+Phase B correction_v1 DONE in 1832s
+Results: /home/user/exp03_repro/correction_v1/results/freerun_stats_v1.json

@@ -1,0 +1,27 @@
+lock verified: Exp03m-LOCK-v1 sha256=c5edfef849ac2e9d...
+prepared: n_feat=131046 train=98276 test=16372; lock sha=c5edfef849ac2e9d
+bits=None: clip U=0.0000 Y=0.0000 (eval: U=0.0000 Y=0.0000)
+bits=12: clip U=0.0000 Y=0.0000 (eval: U=0.0000 Y=0.0000)
+bits=8: clip U=0.0000 Y=0.0000 (eval: U=0.0000 Y=0.0000)
+bits=4: clip U=0.0000 Y=0.0000 (eval: U=0.0000 Y=0.0000)
+ridge fitted 0.1s
+25 ESN objects built 0.2s
+train reservoirs + readouts: 476.1s
+  eval 20/324 (25s)
+  eval 40/324 (50s)
+  eval 60/324 (75s)
+  eval 80/324 (102s)
+  eval 100/324 (127s)
+  eval 120/324 (152s)
+  eval 140/324 (177s)
+  eval 160/324 (203s)
+  eval 180/324 (228s)
+  eval 200/324 (253s)
+  eval 220/324 (279s)
+  eval 240/324 (305s)
+  eval 260/324 (330s)
+  eval 280/324 (355s)
+  eval 300/324 (380s)
+evaluation done: 381.4s
+saved results/formal_predictions.npz
+DONE train/eval (858s)

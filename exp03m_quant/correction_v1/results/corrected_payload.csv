@@ -1,0 +1,5 @@
+condition,bits_per_value,payload_bits,bytes_per_channel,bytes_total_2ch,bytes_per_update_2ch,pct_of_float64,reduction_vs_float64_pct,packing,claim
+float64,64,2095616,130976,261952,16.0,100.0,0.0,per-channel contiguous tight packing (ceil to byte); excludes timestamps/masks/packet headers,theoretical tight-packed payload (no physical packed byte stream emitted)
+12-bit,12,392928,24558,49116,3.0,18.75,81.25,per-channel contiguous tight packing (ceil to byte); excludes timestamps/masks/packet headers,theoretical tight-packed payload (no physical packed byte stream emitted)
+8-bit,8,261952,16372,32744,2.0,12.5,87.5,per-channel contiguous tight packing (ceil to byte); excludes timestamps/masks/packet headers,theoretical tight-packed payload (no physical packed byte stream emitted)
+4-bit,4,130976,8186,16372,1.0,6.25,93.75,per-channel contiguous tight packing (ceil to byte); excludes timestamps/masks/packet headers,theoretical tight-packed payload (no physical packed byte stream emitted)

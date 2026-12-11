@@ -1,0 +1,9 @@
+surrogates generated: 20 in 336s
+  malecns s7: 6.2s
+  malecns s21: 6.2s
+  malecns s42: 6.2s
+  malecns s99: 6.2s
+  malecns s123: 6.2s
+eval done: 110 (method,seed) free-runs in 681s
+baselines done
+Phase B DONE

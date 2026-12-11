@@ -1,0 +1,51 @@
+{
+  "graph_path": "data/primary/malecns_top2048.npz",
+  "graph_format": "npz",
+  "graph_level": "neuron_primary",
+  "paper_gate": {
+    "primary_claim_requires_neuron_level": true,
+    "recommended_dataset": "male-cns:v1.0",
+    "recommended_min_nodes": 1024,
+    "recommended_exploratory_seeds": 30,
+    "recommended_confirmatory_seeds": 50,
+    "recommended_min_synapses": 5,
+    "require_no_duplicate_experiments": true,
+    "require_structural_audit": true,
+    "require_lock_hash_integrity": true,
+    "require_exact_confirmatory_seed_range": true,
+    "require_benchmark_preflight": true
+  },
+  "run": {
+    "seeds": 30,
+    "seed_start": 1000,
+    "washout": 200,
+    "train_len": 5000,
+    "val_len": 2500,
+    "test_len": 2500,
+    "low_train_len": 750,
+    "seq_train_frac": 0.55,
+    "seq_val_frac": 0.2,
+    "ridge_grid": [
+      1e-08,
+      1e-06,
+      0.0001,
+      0.01,
+      1.0
+    ],
+    "reservoir": {
+      "spectral_radius": 0.9,
+      "leak": 0.5,
+      "input_scale": 0.5
+    },
+    "very_low_train_len": 300,
+    "seq_low_train_frac": 0.2
+  },
+  "confirmatory": {
+    "seeds": 50,
+    "seed_start": 50000,
+    "ids": [
+      "N039",
+      "N040"
+    ]
+  }
+}

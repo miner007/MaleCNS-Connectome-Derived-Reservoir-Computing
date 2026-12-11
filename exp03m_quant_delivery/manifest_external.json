@@ -1,0 +1,77 @@
+{
+ "manifest_id": "Exp03m-EXTERNAL",
+ "note": "large artifacts on disk, excluded from ZIP; paths relative to /home/user/exp03m_quant",
+ "ts": "2026-10-15T05:52:19+0800",
+ "files": [
+  {
+   "path": "results/formal_predictions.npz",
+   "sha256": "dc8f1a830bbec4d14f366229ad89a0a905fb6c135b2995a83660a26855a061ec",
+   "bytes": 43060014
+  },
+  {
+   "path": "results/predictions_q12_h1.csv",
+   "sha256": "928d1eff6917a809599c601339de94e33be42a27e9dfc2b9e690b963b8dc6afa",
+   "bytes": 9741045
+  },
+  {
+   "path": "results/predictions_q12_h10.csv",
+   "sha256": "d8a1c57bc3a63062d45e973eab8938d9001b5382f5a9e183aa485aa2155f90fc",
+   "bytes": 9788787
+  },
+  {
+   "path": "results/predictions_q12_h5.csv",
+   "sha256": "6b53dca9ccc5fce0964b3122865b6c9a8048a15caae2d1f7c1cea1c4155c81eb",
+   "bytes": 9754961
+  },
+  {
+   "path": "results/predictions_q4_h1.csv",
+   "sha256": "00440d7ae1cd30d87ca2b585e0fd4e9c5f2b44ffce635685db7bc17de93e16c3",
+   "bytes": 9624422
+  },
+  {
+   "path": "results/predictions_q4_h10.csv",
+   "sha256": "dcdc1cdab8d44a85a87c2ed8190bf31ec50e4f09aa2dc1de4d3caa9d6ab438c9",
+   "bytes": 9450763
+  },
+  {
+   "path": "results/predictions_q4_h5.csv",
+   "sha256": "ab3043536aacbabc20e8651da75b3ae86fc3b255fa8392a73d159be3e0da0195",
+   "bytes": 9409774
+  },
+  {
+   "path": "results/predictions_q8_h1.csv",
+   "sha256": "3aaca5c0592c00f45fd70e6db247e96af95bd6fa40be686968289f758f724ec1",
+   "bytes": 9728547
+  },
+  {
+   "path": "results/predictions_q8_h10.csv",
+   "sha256": "ddfa027ff757749015ef2f6860e322ba753dc033e26fb4527b047ad2a6fa228e",
+   "bytes": 9737136
+  },
+  {
+   "path": "results/predictions_q8_h5.csv",
+   "sha256": "8bab0b69d965639d1ce4cd2613c75143ed43c1903520342a455d910741b11385",
+   "bytes": 9680068
+  },
+  {
+   "path": "results/predictions_uq_h1.csv",
+   "sha256": "59aab9fe8a13f0ce3c75d4458a86304c11e9b58fd45b1fd21fbc34af4c8f6c34",
+   "bytes": 9741357
+  },
+  {
+   "path": "results/predictions_uq_h10.csv",
+   "sha256": "f746ba7c5672cee772fb58007c45deaba7b11b35ace07e90e549b34abdd5352e",
+   "bytes": 9789102
+  },
+  {
+   "path": "results/predictions_uq_h5.csv",
+   "sha256": "3bcd573cb2857bf476cd9333d5d557210105420cc1217ab64381b1bd3fe0d08f",
+   "bytes": 9755903
+  },
+  {
+   "path": "results/prepared.npz",
+   "sha256": "e8f68b21189c94237dfe495ea0d0323614a871eb25ebae796f7c009e621d551f",
+   "bytes": 63689332
+  }
+ ]
+}

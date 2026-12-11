@@ -1,0 +1,588 @@
+{
+  "schema": "exp03d-q1-v3-preregistration-lock",
+  "frozen_utc": "2026-09-13T19:47:29.931500+00:00",
+  "confirmatory_ids": [
+    "N039",
+    "N040"
+  ],
+  "confirmatory_seed_policy": {
+    "seeds": 50,
+    "seed_start": 50000,
+    "ids": [
+      "N039",
+      "N040"
+    ]
+  },
+  "exploratory_seed_policy": {
+    "seed_start": 1000,
+    "seeds": 30
+  },
+  "files": {
+    "catalog": {
+      "path": "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/experiments/catalog_N40.json",
+      "sha256": "0dd348710d0f8db58edeb1b5935b40ee99d8c5e378d7777bf15d7ffdf70a02cc"
+    },
+    "config": {
+      "path": "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/config.local.json",
+      "sha256": "7095e600ccb945847eac25d1ec26aeb1148499a8e1d48de79721afa7865f9be9"
+    },
+    "graph": {
+      "path": "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/data/primary/malecns_top2048.npz",
+      "sha256": "d1feaeb8b3753623fdba8a42c9a0267fc64dbeaffa6582c1234fb3ecf375f9d9"
+    },
+    "engine": {
+      "path": "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/src/engine.py",
+      "sha256": "af58d34199b9e18877a91f7f73872c76fa85afe95e169c6ed16f8b7414f0c36b"
+    },
+    "graph_code": {
+      "path": "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/src/graph.py",
+      "sha256": "c3d3aa9438bddc5b885e9ee257d4b6ea1b9b0617f51575c5dcf353623b981ebb"
+    },
+    "reservoir": {
+      "path": "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/src/reservoir.py",
+      "sha256": "d6b31c1e570b496ca6aa419799d5de14a42565be4137241c8b824fe9eff16702"
+    },
+    "benchmarks": {
+      "path": "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/src/benchmarks.py",
+      "sha256": "66acdd80875201a0ffde9f7a434d38182960dc4a7a8c0ffc7963c25ec19f5422"
+    },
+    "stats": {
+      "path": "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/src/stats.py",
+      "sha256": "ff712d7e1d5f6ece3cb95bafe7a2d5fdef020b97b64fad580a9a29447050e6de"
+    },
+    "run_one": {
+      "path": "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/scripts/run_one.py",
+      "sha256": "2df69342f630b5252fc756af98afcc31c596ddd3532b9ad15adf26c037490e0c"
+    },
+    "summarize": {
+      "path": "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/scripts/summarize.py",
+      "sha256": "360e483d0adf0cef19802a90a5ebfbdbb70b13662d7688aebf19399d1a2be975"
+    },
+    "execution_ledger": {
+      "path": "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/scripts/execution_ledger.py",
+      "sha256": "c5050dd9eb98c0fb2d0651d653a0db85d0ef8a2c8b9eed6b71c0c2787c5a630e"
+    },
+    "account_experiment": {
+      "path": "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/scripts/account_experiment.py",
+      "sha256": "d2bbf1235efc6c94db00023d49eacae053e24331efc974153fb5bde42d6c7d77"
+    },
+    "paper_readiness": {
+      "path": "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/scripts/paper_readiness_check.py",
+      "sha256": "2ff5bea6117392777a028dd875bf6938191b8a472b267fbdc80d71e88a9d96e9"
+    },
+    "freeze_preregistration": {
+      "path": "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/scripts/freeze_preregistration.py",
+      "sha256": "e357d835fd8917168465b56d42c4bdf61f73a54a848a4f0d8767115b4defc2d2"
+    },
+    "verify_preregistration": {
+      "path": "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/scripts/verify_preregistration.py",
+      "sha256": "ad947d824e4a3c8004accf74649acfee2ba3c1b8364ea617acbd0b9ffb3aa431"
+    }
+  },
+  "benchmark_preflight_sha256": "2bafbc7b6d5f575e90bbbc6872bcc6678b1b6f3cf85afee280a9761cf9070457",
+  "structural_audit_sha256": "537f47f4ee311f48baee7e1325d2489372a7d8bc0982d5776070a550ac574666",
+  "execution_ledger_sha256_at_lock": "98400fba2de16a3206ca2d8c8419aebb2659c823673c1a71163cd3687e20690f",
+  "execution_accounting_at_lock": {
+    "total_catalog": 40,
+    "by_status": {
+      "BLOCKED_WITH_REASON": [],
+      "COMPLETED": [
+        "N001",
+        "N002",
+        "N003",
+        "N004",
+        "N005",
+        "N006",
+        "N007",
+        "N008",
+        "N009",
+        "N010",
+        "N011",
+        "N012",
+        "N013",
+        "N014",
+        "N015",
+        "N016",
+        "N017",
+        "N018",
+        "N019",
+        "N020",
+        "N021",
+        "N022",
+        "N023",
+        "N024",
+        "N025",
+        "N026",
+        "N027",
+        "N028",
+        "N029",
+        "N030",
+        "N031",
+        "N032",
+        "N033",
+        "N034",
+        "N035",
+        "N036",
+        "N037",
+        "N038"
+      ],
+      "EXCLUDED_BY_PREREGISTRATION": [],
+      "FAILED": [],
+      "PENDING": [
+        "N039",
+        "N040"
+      ],
+      "RUNNING": []
+    },
+    "terminal_count": 38,
+    "all_40_terminally_accounted": false,
+    "all_40_justifiably_accounted": false,
+    "unaccounted_ids": [
+      "N039",
+      "N040"
+    ],
+    "failed_ids": [],
+    "blocked_ids": [],
+    "excluded_ids": [],
+    "primary_ids": [
+      "N004",
+      "N009",
+      "N013",
+      "N014",
+      "N015",
+      "N016",
+      "N017",
+      "N018",
+      "N019",
+      "N020",
+      "N039",
+      "N040"
+    ],
+    "primary_completed_ids": [
+      "N004",
+      "N009",
+      "N013",
+      "N014",
+      "N015",
+      "N016",
+      "N017",
+      "N018",
+      "N019",
+      "N020"
+    ],
+    "primary_required_complete": false,
+    "secondary_ids": [
+      "N001",
+      "N002",
+      "N003",
+      "N005",
+      "N006",
+      "N007",
+      "N008",
+      "N010",
+      "N011",
+      "N012",
+      "N021",
+      "N022",
+      "N023",
+      "N024",
+      "N025",
+      "N026",
+      "N027",
+      "N028",
+      "N029",
+      "N030",
+      "N031",
+      "N032",
+      "N033",
+      "N034",
+      "N035",
+      "N036",
+      "N037",
+      "N038"
+    ],
+    "secondary_justifiably_accounted_ids": [
+      "N001",
+      "N002",
+      "N003",
+      "N005",
+      "N006",
+      "N007",
+      "N008",
+      "N010",
+      "N011",
+      "N012",
+      "N021",
+      "N022",
+      "N023",
+      "N024",
+      "N025",
+      "N026",
+      "N027",
+      "N028",
+      "N029",
+      "N030",
+      "N031",
+      "N032",
+      "N033",
+      "N034",
+      "N035",
+      "N036",
+      "N037",
+      "N038"
+    ],
+    "secondary_accounting_complete": true,
+    "confirmatory_ids": [
+      "N039",
+      "N040"
+    ],
+    "confirmatory_completed_ids": [],
+    "confirmatory_required_complete": false,
+    "no_failed_experiments": true
+  },
+  "preconfirm_execution_snapshot": {
+    "N001": {
+      "status": "COMPLETED",
+      "result_sha256": "e89a07eff9eb2399e77c5c095b0f29899a024984baf583a544620e3fb017a8ad",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N001/result.json"
+      ]
+    },
+    "N002": {
+      "status": "COMPLETED",
+      "result_sha256": "4d2b1485dfaf76057acb3c216208d16b90576727561c05298b5d6584a771e4a2",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N002/result.json"
+      ]
+    },
+    "N003": {
+      "status": "COMPLETED",
+      "result_sha256": "535cc38f7f44046f08598e4ac179a89602e55bce6ab6c4d64686b755f2d11669",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N003/result.json"
+      ]
+    },
+    "N004": {
+      "status": "COMPLETED",
+      "result_sha256": "f347c542610543c8da1027d6cc138d2730c62f21f683ba6f9df19fcb25c665fa",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N004/result.json"
+      ]
+    },
+    "N005": {
+      "status": "COMPLETED",
+      "result_sha256": "12019717eb018ed72e5f72e080cbc6182f77fc70c83903b3175aedd5e62d9e71",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N005/result.json"
+      ]
+    },
+    "N006": {
+      "status": "COMPLETED",
+      "result_sha256": "10c6d6bbe0b0347d7d0015a4269d468cdc099482c9603ae2223bb55097c864ab",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N006/result.json"
+      ]
+    },
+    "N007": {
+      "status": "COMPLETED",
+      "result_sha256": "af0d24490393219df5c70cdcbcb995e3e677d00448293c51e80c73b6bd3cf451",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N007/result.json"
+      ]
+    },
+    "N008": {
+      "status": "COMPLETED",
+      "result_sha256": "488d86f833dd7116519336b332fe70ce9f4afdcc8a5f9bde167a7070ebb6a1c4",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N008/result.json"
+      ]
+    },
+    "N009": {
+      "status": "COMPLETED",
+      "result_sha256": "d12cee4a8da53d04eb016bb5a8f2dbe26a608711018baa40a050a69df414d9c8",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N009/result.json"
+      ]
+    },
+    "N010": {
+      "status": "COMPLETED",
+      "result_sha256": "8fda6402a2926d7a98c6bf5e72a87fa63f11a989a955273573409b89a8100c64",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N010/result.json"
+      ]
+    },
+    "N011": {
+      "status": "COMPLETED",
+      "result_sha256": "0624d067dbfbf0f15f6cb5cdc547c570fafeff986c383b4af4b0a96338d5a95e",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N011/result.json"
+      ]
+    },
+    "N012": {
+      "status": "COMPLETED",
+      "result_sha256": "00a4264682a1835f7071e083ed4ce35d5997558a0528639162aa062a030cba03",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N012/result.json"
+      ]
+    },
+    "N013": {
+      "status": "COMPLETED",
+      "result_sha256": "a02e556a21469866180087a65e5edfd8173a3980842ed0beea61b8643acb0286",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N013/result.json"
+      ]
+    },
+    "N014": {
+      "status": "COMPLETED",
+      "result_sha256": "ef2b7216317ed36a8a0bfa14a97a9efaf6973ba958a29afa991ed76a4f3a8d6f",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N014/result.json"
+      ]
+    },
+    "N015": {
+      "status": "COMPLETED",
+      "result_sha256": "1ef2d7e07eb99d493e379d14309bce1f67e810be41e5a602e1eea7f3da804f29",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N015/result.json"
+      ]
+    },
+    "N016": {
+      "status": "COMPLETED",
+      "result_sha256": "b32de1bf812fdd9d9c1dc9110ab417b3b0d1ca674e081fa03b1418d23d8041f1",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N016/result.json"
+      ]
+    },
+    "N017": {
+      "status": "COMPLETED",
+      "result_sha256": "55627fd87bc1ca7e441503eb00b590e5a229e1a6fdcf6c852aa64262d2b698d4",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N017/result.json"
+      ]
+    },
+    "N018": {
+      "status": "COMPLETED",
+      "result_sha256": "1b5e11f4cb54653a66025fbe647c1aaa062b12d579714b1b755152faa8c1d61e",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N018/result.json"
+      ]
+    },
+    "N019": {
+      "status": "COMPLETED",
+      "result_sha256": "d09cc61ec23e468fd1141a6963bc8c3a9ee058c09ba11e304d17075747b0a8a0",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N019/result.json"
+      ]
+    },
+    "N020": {
+      "status": "COMPLETED",
+      "result_sha256": "993250abe8931a5d6cfb80c4901a0b31cce717f629abe23d9853329e33448d4f",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N020/result.json"
+      ]
+    },
+    "N021": {
+      "status": "COMPLETED",
+      "result_sha256": "3f00bbfb4ac480099ba070289e6ec4aa00dcf21285e3f500d61910b31382ee96",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N021/result.json"
+      ]
+    },
+    "N022": {
+      "status": "COMPLETED",
+      "result_sha256": "a049e2874653ea480398e59fef0ae2a3e2abca33bf24c4d986a3bb11a19e55ef",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N022/result.json"
+      ]
+    },
+    "N023": {
+      "status": "COMPLETED",
+      "result_sha256": "a83a59d5494a513aff707f06cf5032e2efe7dceea4ca9771f26aae996fd065bb",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N023/result.json"
+      ]
+    },
+    "N024": {
+      "status": "COMPLETED",
+      "result_sha256": "88cc60eab047b667a6607a6bf5f3704920a5a27d2290f6320a0d73f57de7ada6",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N024/result.json"
+      ]
+    },
+    "N025": {
+      "status": "COMPLETED",
+      "result_sha256": "926e76448a1d7f4ce3443856eb5d420dcda33adb0c7a28d84ed816a74bdeef51",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N025/result.json"
+      ]
+    },
+    "N026": {
+      "status": "COMPLETED",
+      "result_sha256": "5a7adf52bd1f4c1a47063f70cfc0db159cc876316315848270bbbcdb9e8778d5",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N026/result.json"
+      ]
+    },
+    "N027": {
+      "status": "COMPLETED",
+      "result_sha256": "8aa166d6717797652eceffb040555beb17da0c98cdc4b8e2fbd50736bb2c3e2f",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N027/result.json"
+      ]
+    },
+    "N028": {
+      "status": "COMPLETED",
+      "result_sha256": "c07a7a9e244aab1e4d65caca0f8685a6554207728e3ba4ddde2a999415049d70",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N028/result.json"
+      ]
+    },
+    "N029": {
+      "status": "COMPLETED",
+      "result_sha256": "a73a54dd78cdb0be2f68eecb629b9e87e0a014671f601cb0f837d2e2780bf376",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N029/result.json"
+      ]
+    },
+    "N030": {
+      "status": "COMPLETED",
+      "result_sha256": "4b1c7b21c55adb35527e43e580c06abe96d404ba7ff90299f5cc6687ff24fd09",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N030/result.json"
+      ]
+    },
+    "N031": {
+      "status": "COMPLETED",
+      "result_sha256": "106573a54a64b74a85f5397149585bbece976e00e36c49a34a912854093c4778",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N031/result.json"
+      ]
+    },
+    "N032": {
+      "status": "COMPLETED",
+      "result_sha256": "10c296eb57633721800f47216f4165af04f40191095661c20480f9e70b0d31b5",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N032/result.json"
+      ]
+    },
+    "N033": {
+      "status": "COMPLETED",
+      "result_sha256": "0333556b0fb88ce56c0ab654021eb36264cd5e5fa953e7148e69ef3af03d7dcb",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N033/result.json"
+      ]
+    },
+    "N034": {
+      "status": "COMPLETED",
+      "result_sha256": "2bc358b559179f76799e8322d6511049b73fcedaaa09b88be42c6809d6c0f0ed",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N034/result.json"
+      ]
+    },
+    "N035": {
+      "status": "COMPLETED",
+      "result_sha256": "0c273f2de23b58f8d1234aa7985a6f9c53fe41f931dfba29af078be259f09499",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N035/result.json"
+      ]
+    },
+    "N036": {
+      "status": "COMPLETED",
+      "result_sha256": "45e3b830be769311cdd097c15ec8aa3a18af12874f22ba3e06678b89d60bdb0b",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N036/result.json"
+      ]
+    },
+    "N037": {
+      "status": "COMPLETED",
+      "result_sha256": "ee44438d2036aa238f107e89c28153bedb5a0225a27f5fe0fde8215e2acc6941",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N037/result.json"
+      ]
+    },
+    "N038": {
+      "status": "COMPLETED",
+      "result_sha256": "7f9cf5e78d4ad78d4811bccb6ecba5bd147f5840ac9b6ac9daed40f1556d8f07",
+      "rows": 30,
+      "reason": null,
+      "evidence": [
+        "/home/user/.openclaw/workspace/\u7814\u7a76\u5be6\u9a57/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/results/N038/result.json"
+      ]
+    }
+  },
+  "rule": "After this lock, do not modify any frozen file, graph, benchmark generator, catalog, config, statistics, or runner before N039/N040. Confirmatory runs must use the exact locked seed range and count. If anything changes, create a new lock and use a new untouched seed range."
+}

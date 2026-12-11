@@ -1,0 +1,766 @@
+{
+  "manifest_id": "exp03-repro-freerun-correction_v2",
+  "ts": "2026-10-23",
+  "note": "Output scale fix (one line: remove scaler_y.inverse_transform from free_run). Models saved in correction_v1/ are reused \u2014 no retraining. Results = \u8f38\u51fa\u5c3a\u5ea6\u4fee\u6b63\u5f8c\u7684\u65e2\u6709\u8a2d\u5b9a\u7d50\u679c (seed=7). NOT final official assessment (loader uses full-data mean; official split pending).",
+  "files": [
+    {
+      "path": "results/full_set_seed7.json",
+      "sha256": "a4b0839ca88fafab7d781cba841debdb5b3befb74126c0b528443818cf396777",
+      "bytes": 13757
+    },
+    {
+      "path": "results/per_sample_seed7.npz",
+      "sha256": "0d3686f7feac209c936e4ea18763b74b1134ec76679a3f9930185f00d8ed1436",
+      "bytes": 7796352
+    },
+    {
+      "path": "results/scale_regression.json",
+      "sha256": "c77fc4e78087cdf47ddd268e11032f588d1ad1cfccfdbe877292932fbe8fb866",
+      "bytes": 787
+    },
+    {
+      "path": "results/seed7_reinfer.json",
+      "sha256": "fdecbd01c5b2dd63edf86d40c19e89ba3493eca449d1ba0dc3eb0648776a05c1",
+      "bytes": 5395
+    },
+    {
+      "path": "scripts/reinfer_seed7.py",
+      "sha256": "98bc8e18f18a89067cd75a97780089fcb94d66cda5b71c93efe5fe8f89211a99",
+      "bytes": 6932
+    },
+    {
+      "path": "docs/CHANGELOG.md",
+      "sha256": "2eebd96815faf3ef7349fca24b84f516752eb29509a04c8acd32adb79eeb4c87",
+      "bytes": 2467
+    },
+    {
+      "path": "src/__init__.py",
+      "sha256": "275e0d0c008343c840e0aff9d45d83a9286eab58b76e14f2de8e75b985b4ae2b",
+      "bytes": 126
+    },
+    {
+      "path": "src/arx.py",
+      "sha256": "506f9cc1ee65977e5e46d9419524e3d57be621b32ddbe810bb45e7be2e5948fb",
+      "bytes": 7061
+    },
+    {
+      "path": "src/esn.py",
+      "sha256": "2d19f80c16548bec0cbf078a964d0c97cd02ad3f792e029951ccbbcc464cecb5",
+      "bytes": 8919
+    },
+    {
+      "path": "src/esn_v1.py",
+      "sha256": "854eef8f58af7c7ecc81e355524a02554c7dc20c3238a32e0ea1db8a751f8429",
+      "bytes": 9484
+    },
+    {
+      "path": "src/features.py",
+      "sha256": "4723b189d3b5478567717a72eb27c638cefcde04daa0ee9c168cd1eb7c1a726a",
+      "bytes": 2492
+    },
+    {
+      "path": "src/graph.py",
+      "sha256": "c3d3aa9438bddc5b885e9ee257d4b6ea1b9b0617f51575c5dcf353623b981ebb",
+      "bytes": 19713
+    },
+    {
+      "path": "src/preprocessing.py",
+      "sha256": "4867313cee1440fecd738d9c00b90c41203e776c0f37ed7b1831c3cf11229014",
+      "bytes": 2759
+    },
+    {
+      "path": "src/scorer.py",
+      "sha256": "688a4edcd5f748c6ae45790310fca6d8fc2a3d2e3f57a4a225e17a56dc5cf7c1",
+      "bytes": 1838
+    },
+    {
+      "path": "src/surrogates_exp03m.py",
+      "sha256": "b85b5edcb85cb89a6c79baa2de56a047962da85105124f78a543f852b36d0e24",
+      "bytes": 5929
+    },
+    {
+      "path": "tests/test_acceptance.py",
+      "sha256": "49cf61faf912c849ec28b5dfac6b96f1a9fdf6703650347f23cc65cc6df5748d",
+      "bytes": 10657
+    },
+    {
+      "path": "tests/test_scale_regression.py",
+      "sha256": "0b9d4c7a26a11d4c298e511361ab9fbf971cb0de286759dc1c807da3e530c39e",
+      "bytes": 6362
+    }
+  ],
+  "models_referenced": [
+    {
+      "path": "arx.npz",
+      "sha256": "d0a9441e566569bff283000f927a8e3af22dbef2ea3751109d841fc912d68a5e",
+      "bytes": 799,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_malecns_s123.npz",
+      "sha256": "f38ec14802beb25a9852dbe48abe7de4284fe4c2b3378fee756eddea1b93dc91",
+      "bytes": 583650,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_malecns_s21.npz",
+      "sha256": "94df9cc8ed91a3dfa0b5fafecb72feaf9935b62eb5584ba5394a82fd873f4a2b",
+      "bytes": 583675,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_malecns_s42.npz",
+      "sha256": "151515a2e8bf53d17575d48606d7f03882589c577d2da898192a30fec38f4cba",
+      "bytes": 583660,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_malecns_s7.npz",
+      "sha256": "1fd17b7457576a2d7ffdd4446502134dad06388c561e8ec1cb9a57d1d5607bf7",
+      "bytes": 583677,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_malecns_s99.npz",
+      "sha256": "dbc4c9c44dfa22601a0a6c5c78efa7675403bb81c88053f8e0a290aaff3b189c",
+      "bytes": 583674,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_random_esn_s123.npz",
+      "sha256": "65d3c3c3213e1e3897937794a0ae564dcef0585a40fc914f8c763c7541bcde8d",
+      "bytes": 1946652,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_random_esn_s21.npz",
+      "sha256": "20f4407f6fa52f256998dc65d98629426b5a63610c82c4bd37367621b8510d7a",
+      "bytes": 1946831,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_random_esn_s42.npz",
+      "sha256": "8647725a6bd934d89c35b639afdacff7393fe6511caf6fb2073eec008e78215b",
+      "bytes": 1946849,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_random_esn_s7.npz",
+      "sha256": "ede720caecc3266ec603df9ee74131af7b2dd7a74438659385ab0f5c2cc78dd3",
+      "bytes": 1946421,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_random_esn_s99.npz",
+      "sha256": "705c619095d815d0eb258b8ec071cb608a8ba5f214fca7bf3ecacb5c67987508",
+      "bytes": 1946714,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7000_s123.npz",
+      "sha256": "570d5f7d949eb8ec65ac929cdffff711d2bd0f9d97f7fee43287a315494eb606",
+      "bytes": 1901003,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7000_s21.npz",
+      "sha256": "1492d8ea820dd73c975aefd6b3b8ab514fd6aec038595fdce37868024f601f2f",
+      "bytes": 1901013,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7000_s42.npz",
+      "sha256": "3584d2c273b0a795cfdbec0a69e8348f39089f04471d76381b5fd230071881f2",
+      "bytes": 1900986,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7000_s7.npz",
+      "sha256": "3963f12c0ebcc1900834e190797e7d2f46fd1305f098397329cc90abb2ce5289",
+      "bytes": 1900989,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7000_s99.npz",
+      "sha256": "d9adb97a3cd3ab17763ba618694f5c5da0562dc4ba7993a1a31dfe02d24ebeee",
+      "bytes": 1900981,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7001_s123.npz",
+      "sha256": "ddda8f4e1935c5e959525d2c46a3cad0006c5242cdb491f6d99cad4815d5229b",
+      "bytes": 1900521,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7001_s21.npz",
+      "sha256": "52e780c2499c70b9daa506379fb368c572f29a9b800d3c0f14ed5e1cfccfb65a",
+      "bytes": 1900544,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7001_s42.npz",
+      "sha256": "98fa33bc43ba0175734222a64c833b7f8b5842d194e6256d9ab723dfe5c66b7f",
+      "bytes": 1900518,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7001_s7.npz",
+      "sha256": "2b44e891f48ad619b4b67446bb41b681945952671dab852bb279f08eded16a3b",
+      "bytes": 1900521,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7001_s99.npz",
+      "sha256": "943136bb7856fadb0bc55edf3b72a6813028aaea4a0c58b65989b2d9aaf53a83",
+      "bytes": 1900522,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7002_s123.npz",
+      "sha256": "cce15c1a7fa49eb417a329c3f4b2b06340c8f892832fab57af7c5f2aaff62066",
+      "bytes": 1901059,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7002_s21.npz",
+      "sha256": "d725358cf02f32a08351945093aca2ea481ec2d419a40bd01e38f9148d5afcc3",
+      "bytes": 1901079,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7002_s42.npz",
+      "sha256": "ea969a72e7a77a1c56ddf95b6f61d42363672ad680a2cc53a8680dcaf8b3054a",
+      "bytes": 1901045,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7002_s7.npz",
+      "sha256": "58d5599eba6b36cba649ab8ec26edcc0e7bcf6b596f7f33ae23b098142a28ce8",
+      "bytes": 1901086,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7002_s99.npz",
+      "sha256": "8d6b2a34437fb824a9ac15862ce90bbf9fce28e05405683a22214164e69b7d94",
+      "bytes": 1901039,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7003_s123.npz",
+      "sha256": "5b019cdd035e1e8595849da1e9570243fa320365d704da99efc25880ba4fb07b",
+      "bytes": 1900694,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7003_s21.npz",
+      "sha256": "9f4416866a1ea9af3939fc6b773f069a8969c324ed8bd834e5c3a8c903b5f396",
+      "bytes": 1900698,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7003_s42.npz",
+      "sha256": "96d09bf3ee27a380e5d3d81badc568f94b4714a77c2f5944d16aa1adc953fc29",
+      "bytes": 1900699,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7003_s7.npz",
+      "sha256": "3592b0058e8fa43494e26cfbdb4748ec93b4e4080cd4abbb5328c3ae72a57d08",
+      "bytes": 1900696,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7003_s99.npz",
+      "sha256": "bb53b04500818d57368d47d164d2510bd60e256fc892c359e8ab63109810cf98",
+      "bytes": 1900692,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7004_s123.npz",
+      "sha256": "73ee747566920e234711797b695993c7b5af4d046a3e5fcc9cbb61a23503e38c",
+      "bytes": 1900622,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7004_s21.npz",
+      "sha256": "07d63af23832ce96a0a5a337cbabf181295b563a6f0a03b9438c64f8f184978d",
+      "bytes": 1900669,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7004_s42.npz",
+      "sha256": "32f82db68d368437f6ae942cc956b35347c2e77e314186363de2e7a8145054ba",
+      "bytes": 1900634,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7004_s7.npz",
+      "sha256": "c8e9a2fca8d220c48c8b43c3c8ea23ba7488c423a467a776c9da184e45da7a8a",
+      "bytes": 1900648,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7004_s99.npz",
+      "sha256": "6c3cceeae3effae6a2af9630c0299695d3e63c300d043f1249e1c3edc653df4a",
+      "bytes": 1900619,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7005_s123.npz",
+      "sha256": "c9f4b431b9d736ed575b514e9dd8adb0d017b1890bd24cdc661d645c5eb9f19a",
+      "bytes": 1900529,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7005_s21.npz",
+      "sha256": "24477dcd1b812eb716d1fa7a1f8df881ba167c75cd2892e3e263ba4c84757911",
+      "bytes": 1900553,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7005_s42.npz",
+      "sha256": "3a3922bd1ef7df425fc0e366790a676c2717828a36a5a5ec72a4c82ba759b3a2",
+      "bytes": 1900498,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7005_s7.npz",
+      "sha256": "ff3bb93fb107ed19bbfccb4766e28c9f659ba8c367353b4adfe9cde3ef95b994",
+      "bytes": 1900539,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7005_s99.npz",
+      "sha256": "67ba63a3984742717e54d9a8cfb9d28bfa7a20fcf45c176826bbc74bbbe877f5",
+      "bytes": 1900514,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7006_s123.npz",
+      "sha256": "5daa5568d0f246986bd68e4b9d588a794c16adc19adbbab4a90c1abaceabbb5d",
+      "bytes": 1900656,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7006_s21.npz",
+      "sha256": "b8a385bef47f4577eb2c861418c54c4046ce0250e989a80050b9dc855e89ac3d",
+      "bytes": 1900687,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7006_s42.npz",
+      "sha256": "3abe1cc13ba44d13ca192741c43b15ce4cdd733d46a100725ee9791fe61b29c7",
+      "bytes": 1900652,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7006_s7.npz",
+      "sha256": "20e18c1d1081e7e32b9cf245d007473e67d22ac0c10ff645419ac6a296a40059",
+      "bytes": 1900672,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7006_s99.npz",
+      "sha256": "b318d0f75f3ad982bbe23f619b8ff8ab0f4031d6ad212f175b8b715453aae6af",
+      "bytes": 1900662,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7007_s123.npz",
+      "sha256": "0084b8e78e8f6a230bbe55d1a39b3c0a75cfc1b0cca9c34c409ea0735c894984",
+      "bytes": 1900530,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7007_s21.npz",
+      "sha256": "83e43973407b925664aeb42176d5f9112823ffbe8f6be5ac1f011c46833299c4",
+      "bytes": 1900572,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7007_s42.npz",
+      "sha256": "a7952e64837eca0b9cec7a0f49fe22e7356bdc485898d6d3a157164acfeaccce",
+      "bytes": 1900524,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7007_s7.npz",
+      "sha256": "ad0f0c64607c355749e7dba166a43612c5713a17e5bb91c78997dec4012d57f7",
+      "bytes": 1900532,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7007_s99.npz",
+      "sha256": "b940c388784e22458d235ad4d89ea82f6ff93a4059982315a348687d5f43ef43",
+      "bytes": 1900514,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7008_s123.npz",
+      "sha256": "e49dac7adf0c3908f2c5183901056d3d71f2025f2c42e6a82aa3a6f33af70c72",
+      "bytes": 1900458,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7008_s21.npz",
+      "sha256": "6445a284da8d468c02a12ced2ca11d0c69bac6c1849d1f353946140f3fb400c8",
+      "bytes": 1900496,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7008_s42.npz",
+      "sha256": "80ba06d9f06196b1f070ec1f1703d365d856e98f4672a2f439a047742e9f34d1",
+      "bytes": 1900447,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7008_s7.npz",
+      "sha256": "4268fceeb1ecbad6949f9035673a07112dd8fac8e0449cf52cf91926f43b00af",
+      "bytes": 1900453,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7008_s99.npz",
+      "sha256": "e9013220db8a23aac6c4be29f163ab19d4de7a23f2a394cbbddfd76bf4ce0015",
+      "bytes": 1900454,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7009_s123.npz",
+      "sha256": "dea614b5204e145128b3bc912a914092f747abbaec24af600247ca6047dce4a7",
+      "bytes": 1900923,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7009_s21.npz",
+      "sha256": "5f17886babe211cbde407e2ffe2c1273dd49be152ab1601b9035a48bf4fefa22",
+      "bytes": 1900924,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7009_s42.npz",
+      "sha256": "35fc856e0e0ac9db7f447eb60b694cadd73b6e492e0ca1ce2de561635f01e96b",
+      "bytes": 1900924,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7009_s7.npz",
+      "sha256": "6774d0a0c33fc5b015527e439d28a2fece3b05355cfe854669d46f084406e644",
+      "bytes": 1900934,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7009_s99.npz",
+      "sha256": "7d9a4a7e8541deabd18530f6606e1fd63aed3dd6af8de8e1b66a37694e1dde11",
+      "bytes": 1900878,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7010_s123.npz",
+      "sha256": "1d1c48aadaa374fefd036d2f18c99227bbbe447a42271aaf80ed89e7d143830e",
+      "bytes": 1900730,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7010_s21.npz",
+      "sha256": "777b5caf6cac6528d0674950a6fec7bca37ab142b0c1e4f6acf0c3591cda1494",
+      "bytes": 1900760,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7010_s42.npz",
+      "sha256": "19e916ed1d6e7b1895c859dcf12f9366dd49d3c279d499f54e092e16ecba97c6",
+      "bytes": 1900724,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7010_s7.npz",
+      "sha256": "fd2500873eb03268affb2d6a8d27587a2981b02cf76068bffb4bde6a3f34f694",
+      "bytes": 1900750,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7010_s99.npz",
+      "sha256": "01175854e5a2aa25a180d7ea0ce0dc9053e66fd8394e1c27c14adec65718f31b",
+      "bytes": 1900725,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7011_s123.npz",
+      "sha256": "44e04bc52b71dd979cd99d812dbea00d40161f7fa01efe6c029b8436395c096a",
+      "bytes": 1900686,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7011_s21.npz",
+      "sha256": "abe678500114d56424d19596dacd8de89a75b428b8c1ef97842ed65843e81079",
+      "bytes": 1900716,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7011_s42.npz",
+      "sha256": "0d0f5315b5238087d3b301d80c4dedddccd6758186566752134705c55927f36b",
+      "bytes": 1900694,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7011_s7.npz",
+      "sha256": "65794af88436525fd937dc7fffa866ce71bdada2c29f639d1e9fded626db72a8",
+      "bytes": 1900713,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7011_s99.npz",
+      "sha256": "7770077d6afcf8bc1a823c63fc49923c70da0ccd972e7f1085b2eeb5d1a16ded",
+      "bytes": 1900680,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7012_s123.npz",
+      "sha256": "e0b28c97ddbce4447643c06cd75fbef3129173d83d67ef892686442716a1d3d3",
+      "bytes": 1900803,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7012_s21.npz",
+      "sha256": "23da9c78640d95ff5da4878d33cb0f3a539be0693e1367a6e5028c1117f05f45",
+      "bytes": 1900827,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7012_s42.npz",
+      "sha256": "d7caa8747051d9bdd0d59bdcae8be745cb2b4c4ffa34a6640fc3ab6a71ab993a",
+      "bytes": 1900797,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7012_s7.npz",
+      "sha256": "6eaf464cdd3d9ea61d9d9b544bbe2f87a2d055f329381543b54eb77c0f877306",
+      "bytes": 1900808,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7012_s99.npz",
+      "sha256": "5fe22cb48560ad069af8f57f2bc0492c0c0c4d8e17c7b12c1135ff66dc6383ef",
+      "bytes": 1900792,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7013_s123.npz",
+      "sha256": "ff5c5d97079f0e1b354d4c3f3877429f07a5a95a51745afe8af4d216caa45764",
+      "bytes": 1900703,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7013_s21.npz",
+      "sha256": "a382ef9a227d01a32a2140f496b3fa560df7b817629cba476b016db12a4dcc8a",
+      "bytes": 1900709,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7013_s42.npz",
+      "sha256": "ea39692d43a457910947007dce9d5c917170246279ac13930b8598c34841ac45",
+      "bytes": 1900688,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7013_s7.npz",
+      "sha256": "b4d89b06fde73f09a264488137428437d0d5a327257b72090d24fbad35c9f811",
+      "bytes": 1900697,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7013_s99.npz",
+      "sha256": "59a9369674b0d0df980dad3c78c9012bebe146ca9371b8530a244605c8c8daaf",
+      "bytes": 1900679,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7014_s123.npz",
+      "sha256": "fccd5b6461b4bcff03382b0e2b7aaedc4915cefc058fee81e8e5b4159b632b13",
+      "bytes": 1900815,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7014_s21.npz",
+      "sha256": "5c4647b6bf2919aab5b87059c8191e710666a3caa7f60d5f288a8e1bc95c9cd9",
+      "bytes": 1900837,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7014_s42.npz",
+      "sha256": "377df8ecf78def6bf1f4eb05846d37fa7f7b2a3a289c5f31d632034a79c2c4ac",
+      "bytes": 1900814,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7014_s7.npz",
+      "sha256": "18bfbc8f45007c1cbb30f14adc74bc3ef9ff1156590c6695f64c33faeb070d0f",
+      "bytes": 1900810,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7014_s99.npz",
+      "sha256": "717ec6003b311c29d17b1715ca7963d32a05371ed06fbf05c5dee4b5ace0f562",
+      "bytes": 1900794,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7015_s123.npz",
+      "sha256": "a2cf3fa0a9c11fef73b0b7d7e1a9fb10f24c0c3bb548368d56b9e25188546cc5",
+      "bytes": 1901188,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7015_s21.npz",
+      "sha256": "623939cca90ed092eae9150e36804fc6d45026724939234464cc6087aace89be",
+      "bytes": 1901205,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7015_s42.npz",
+      "sha256": "62e219e6a60e11f7d5aa33b41b8503833ffa058ef78f51d3bd4ef35695ad9f65",
+      "bytes": 1901199,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7015_s7.npz",
+      "sha256": "5806f1d51820024ac4ff7d8325fefd7d0a1834ca5d52942b723376921607b98c",
+      "bytes": 1901203,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7015_s99.npz",
+      "sha256": "b67697dbbd7d56c3f96968afec038f5580c7135f652033b6d1f274c4d095b5dd",
+      "bytes": 1901181,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7016_s123.npz",
+      "sha256": "1257a3d106d23187c652caa7dffa76e8c8ee6529af990d34c77b8b4d6c28dc43",
+      "bytes": 1900800,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7016_s21.npz",
+      "sha256": "b69c63be30c1c03e42d43c41fc7d6080efa3c5b7a6a43519985f1804ce582e3e",
+      "bytes": 1900820,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7016_s42.npz",
+      "sha256": "8288d6a01659725c99102f80f021617885cc5e0511044f8895ffcbaecf6372bb",
+      "bytes": 1900807,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7016_s7.npz",
+      "sha256": "4f33e1b206012d3f3a6fe5f741ea0662695eac8a5ff5f5972071152300dc6fa4",
+      "bytes": 1900821,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7016_s99.npz",
+      "sha256": "a98e9cc4a23b3160349d53e6ce5aeac800fe450b5a98af263488369464ae3e38",
+      "bytes": 1900783,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7017_s123.npz",
+      "sha256": "11adbcd541fabccbed2869d542ae7ed76df28bb9297928e76b6ad7e053b22164",
+      "bytes": 1900636,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7017_s21.npz",
+      "sha256": "562574fc5580383f0b1e23190c8c7fde66e09f1cdb99bfecc8d6c328e1889a4c",
+      "bytes": 1900676,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7017_s42.npz",
+      "sha256": "9c8ff9c6a9e38941cf18243dc2cc5dd60bc00cdcd9183215b5d71ab4975500af",
+      "bytes": 1900647,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7017_s7.npz",
+      "sha256": "d8783684cc67309967cd80e89b7c6cbf3d2ba7ceb84337f53540ff8d25a9a079",
+      "bytes": 1900636,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7017_s99.npz",
+      "sha256": "c683db5274ee11db82764fc6db13a51d103a7b8f647259455a45e86d4e79a45a",
+      "bytes": 1900633,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7018_s123.npz",
+      "sha256": "2416540c7c149cdbf7e2bf0c4e5907eea9ed8a6854563337f9c6761dc8503319",
+      "bytes": 1900756,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7018_s21.npz",
+      "sha256": "9b291bc0bd1f16ddb97a09c3d58646935df3297795e09e589aa5823793f7d81a",
+      "bytes": 1900796,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7018_s42.npz",
+      "sha256": "66aaa4a057d26cdac85ac51fa9bf3588dcf506291d8a635e2270f457afe7a118",
+      "bytes": 1900758,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7018_s7.npz",
+      "sha256": "e9ed1d1e43cdb86aee93607725fa5f9a8dc0454131d60e448e236492eae53df4",
+      "bytes": 1900761,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7018_s99.npz",
+      "sha256": "53279dccb02747ad0d039490a74b22c47ca4eacd0c3c0a1b3c4856f416f9f15c",
+      "bytes": 1900751,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7019_s123.npz",
+      "sha256": "93084acc677b9036cc64db262275bfecf66d885b2a2c982e0237d35c4e14fee6",
+      "bytes": 1900663,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7019_s21.npz",
+      "sha256": "81e9dc881d21d4bb168dade73e365da5637ad39b5890e5e12fc288a0c4312bf5",
+      "bytes": 1900699,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7019_s42.npz",
+      "sha256": "67d5b987566a2197b3667c83e234ea74e0cf39372e793f665f43e23aa701608c",
+      "bytes": 1900650,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7019_s7.npz",
+      "sha256": "b4c1965fae7bde1fa356d885816a71f833c4c95bf5ade050753eceba71ce501b",
+      "bytes": 1900674,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "esn_surr_7019_s99.npz",
+      "sha256": "8577393088faa202223f6abcf2c45212334f04ca0310cc5ab5dd6a33060e1087",
+      "bytes": 1900659,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    },
+    {
+      "path": "narx.npz",
+      "sha256": "b4c00198eca477b48bc49e1a5c20bd0cba14719f41f753d78dd00fd2c78f46c5",
+      "bytes": 2998,
+      "note": "saved in correction_v1/models/, referenced by correction_v2"
+    }
+  ]
+}

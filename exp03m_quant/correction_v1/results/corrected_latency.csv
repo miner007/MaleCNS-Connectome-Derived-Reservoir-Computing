@@ -1,0 +1,29 @@
+bits,method,p50_ms,p95_ms,note
+float64,ridge_arx,0.05014549242332578,0.05345848039723933,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+float64,random_esn,0.12825800513383,0.13327951601240784,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+float64,malecns,0.1315695117227733,0.13583204563474283,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+float64,surrogate_3001,0.1339089940302074,0.14377204788615927,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+float64,surrogate_3002,0.1334730040980503,0.13651301414938644,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+float64,surrogate_3003,0.13210051110945642,0.13619148812722415,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+float64,malecns_full_window,361.6551889863331,361.6551889863331,"full 5000-sample window, state carried (deterministic run), total ms; NOT per-prediction latency"
+12-bit,ridge_arx,0.05030498141422868,0.05292055720929056,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+12-bit,random_esn,0.12656049511861056,0.1308285427512601,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+12-bit,malecns,0.13141450472176075,0.13549605355365202,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+12-bit,surrogate_3001,0.13936949835624546,0.14461305981967595,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+12-bit,surrogate_3002,0.1321360032306984,0.1373614984913729,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+12-bit,surrogate_3003,0.13115399633534253,0.13845559733454138,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+12-bit,malecns_full_window,360.3919049783144,360.3919049783144,"full 5000-sample window, state carried (deterministic run), total ms; NOT per-prediction latency"
+8-bit,ridge_arx,0.05048600723966956,0.059090147260576466,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+8-bit,random_esn,0.128294006572105,0.134578556753695,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+8-bit,malecns,0.1336090062977746,0.157864490756765,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+8-bit,surrogate_3001,0.1338895090157166,0.13961295917397365,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+8-bit,surrogate_3002,0.13401999603956938,0.13964747631689534,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+8-bit,surrogate_3003,0.1322665048064664,0.14053853956284001,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+8-bit,malecns_full_window,363.1594240141567,363.1594240141567,"full 5000-sample window, state carried (deterministic run), total ms; NOT per-prediction latency"
+4-bit,ridge_arx,0.05119750858284533,0.054093550716061145,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+4-bit,random_esn,0.12800849799532443,0.13355453556869176,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+4-bit,malecns,0.1328129874309525,0.13739806017838416,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+4-bit,surrogate_3001,0.1338139845756814,0.1408125157468021,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+4-bit,surrogate_3002,0.13353901158552617,0.13957057526567948,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+4-bit,surrogate_3003,0.1322215102845803,0.1383639915729873,pre-built-feature local update+readout micro-benchmark; per-arm name retains LAST seed only (not a 5-seed mean); excludes quantize+feature-assembly
+4-bit,malecns_full_window,378.11879598302767,378.11879598302767,"full 5000-sample window, state carried (deterministic run), total ms; NOT per-prediction latency"

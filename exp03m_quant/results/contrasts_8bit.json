@@ -1,0 +1,137 @@
+{
+ "contrasts_8bit_H1": [
+  {
+   "contrast": "M2: malecns - pooled_surrogate (8-bit, H1)",
+   "role": "PRIMARY",
+   "unit": "MAE difference (V)",
+   "point_V": -2.009695032295476e-06,
+   "ci95_lo_V": -2.327749934355488e-06,
+   "ci95_hi_V": -1.7834553996368773e-06,
+   "ci_excludes_zero": true,
+   "ci_label": "MAE-difference CI (paired block bootstrap, L=11, B=2000)",
+   "note": "seed+surrogate aligned pooled AE difference",
+   "bonferroni_alpha": 0.016666666666666666,
+   "significant_bonferroni": false
+  },
+  {
+   "contrast": "malecns - surrogate_3001 (8-bit, H1)",
+   "role": "SECONDARY (individual surrogate)",
+   "unit": "MAE difference (V)",
+   "point_V": -3.6884406739729217e-06,
+   "ci95_lo_V": -4.372461967628927e-06,
+   "ci95_hi_V": -3.1841198129786136e-06,
+   "ci_excludes_zero": true,
+   "ci_label": "MAE-difference CI (paired block bootstrap, L=11, B=2000)",
+   "note": "seed-aligned AE difference"
+  },
+  {
+   "contrast": "malecns - surrogate_3002 (8-bit, H1)",
+   "role": "SECONDARY (individual surrogate)",
+   "unit": "MAE difference (V)",
+   "point_V": -1.976616916762096e-06,
+   "ci95_lo_V": -2.2333192482848705e-06,
+   "ci95_hi_V": -1.76801344216752e-06,
+   "ci_excludes_zero": true,
+   "ci_label": "MAE-difference CI (paired block bootstrap, L=11, B=2000)",
+   "note": "seed-aligned AE difference"
+  },
+  {
+   "contrast": "malecns - surrogate_3003 (8-bit, H1)",
+   "role": "SECONDARY (individual surrogate)",
+   "unit": "MAE difference (V)",
+   "point_V": -3.640275061514103e-07,
+   "ci95_lo_V": -6.378055435855853e-07,
+   "ci95_hi_V": -1.624277380810857e-07,
+   "ci_excludes_zero": true,
+   "ci_label": "MAE-difference CI (paired block bootstrap, L=11, B=2000)",
+   "note": "seed-aligned AE difference"
+  },
+  {
+   "contrast": "M3: malecns - ridge_arx (8-bit, H1)",
+   "role": "PRIMARY",
+   "unit": "MAE difference (V)",
+   "point_V": 0.00153412488402623,
+   "ci95_lo_V": 0.001485916554675347,
+   "ci95_hi_V": 0.0015825779400713317,
+   "ci_excludes_zero": true,
+   "ci_label": "MAE-difference CI (paired block bootstrap, L=11, B=2000)",
+   "note": "seed-aligned AE difference vs deterministic baseline",
+   "bonferroni_alpha": 0.016666666666666666,
+   "significant_bonferroni": false
+  },
+  {
+   "contrast": "malecns - random_esn (8-bit, H1)",
+   "role": "SECONDARY",
+   "unit": "MAE difference (V)",
+   "point_V": 0.0007330333376131599,
+   "ci95_lo_V": 0.0007113606191351357,
+   "ci95_hi_V": 0.0007635350158521744,
+   "ci_excludes_zero": true,
+   "ci_label": "MAE-difference CI (paired block bootstrap, L=11, B=2000)",
+   "note": "seed-aligned AE difference"
+  },
+  {
+   "contrast": "malecns - persistence (8-bit, H1)",
+   "role": "SECONDARY",
+   "unit": "MAE difference (V)",
+   "point_V": -0.020773516596211048,
+   "ci95_lo_V": -0.02162894099906944,
+   "ci95_hi_V": -0.01992857181185352,
+   "ci_excludes_zero": true,
+   "ci_label": "MAE-difference CI (paired block bootstrap, L=11, B=2000)",
+   "note": "seed-aligned AE difference"
+  },
+  {
+   "contrast": "degradation_8bit_vs_unquantized: malecns",
+   "role": "SECONDARY (descriptive bit sensitivity)",
+   "unit": "MAE difference (V)",
+   "point_V": 0.004986510051069034,
+   "ci95_lo_V": null,
+   "ci95_hi_V": null,
+   "ci_excludes_zero": null,
+   "ci_label": "no CI (descriptive; bit conditions are sensitivity conditions)",
+   "note": "relative degradation 36.74% of unquantized MAE",
+   "rel_degradation_pct": 36.73527877885827
+  },
+  {
+   "contrast": "degradation_8bit_vs_unquantized: surrogate_3001",
+   "role": "SECONDARY (descriptive bit sensitivity)",
+   "unit": "MAE difference (V)",
+   "point_V": 0.004980313544879432,
+   "ci95_lo_V": null,
+   "ci95_hi_V": null,
+   "ci_excludes_zero": null,
+   "ci_label": "no CI (descriptive; bit conditions are sensitivity conditions)",
+   "note": "relative degradation 36.69% of unquantized MAE",
+   "rel_degradation_pct": 36.69160437000001
+  },
+  {
+   "contrast": "degradation_8bit_vs_unquantized: ridge_arx",
+   "role": "SECONDARY (descriptive bit sensitivity)",
+   "unit": "MAE difference (V)",
+   "point_V": 0.0014946956062350334,
+   "ci95_lo_V": null,
+   "ci95_hi_V": null,
+   "ci_excludes_zero": null,
+   "ci_label": "no CI (descriptive; bit conditions are sensitivity conditions)",
+   "note": "relative degradation 10.99% of unquantized MAE",
+   "rel_degradation_pct": 10.99321816493183
+  },
+  {
+   "contrast": "degradation_8bit_vs_unquantized: random_esn",
+   "role": "SECONDARY (descriptive bit sensitivity)",
+   "unit": "MAE difference (V)",
+   "point_V": 0.0033432340580225334,
+   "ci95_lo_V": null,
+   "ci95_hi_V": null,
+   "ci_excludes_zero": null,
+   "ci_label": "no CI (descriptive; bit conditions are sensitivity conditions)",
+   "note": "relative degradation 24.49% of unquantized MAE",
+   "rel_degradation_pct": 24.49462564911634
+  }
+ ],
+ "block_len": 11,
+ "n_boot": 2000,
+ "boot_seed": 20261015,
+ "multiplicity": "Bonferroni on 3 primary contrasts; secondary EXPLORATORY"
+}

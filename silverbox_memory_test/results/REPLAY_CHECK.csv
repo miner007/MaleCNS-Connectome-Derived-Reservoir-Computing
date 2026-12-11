@@ -1,0 +1,16 @@
+method,segment,n_samples,max_abs_diff_pred,n_exceed_1e_9,rmse_replay,rmse_saved,rmse_diff,status
+malecns,test_multisine,21688,0.00e+00,0,44.681514,44.681514,0.00e+00,PASS
+malecns,test_arrow_full,40474,0.00e+00,0,44.436918,44.436918,0.00e+00,PASS
+malecns,test_arrow_noex,31999,0.00e+00,0,35.400616,35.400616,0.00e+00,PASS
+random_esn,test_multisine,21688,0.00e+00,0,45.904083,45.904083,0.00e+00,PASS
+random_esn,test_arrow_full,40474,0.00e+00,0,45.419435,45.419435,0.00e+00,PASS
+random_esn,test_arrow_noex,31999,0.00e+00,0,36.283666,36.283666,0.00e+00,PASS
+surr_7000,test_multisine,21688,0.00e+00,0,45.765385,45.765385,0.00e+00,PASS
+surr_7000,test_arrow_full,40474,0.00e+00,0,45.328256,45.328256,0.00e+00,PASS
+surr_7000,test_arrow_noex,31999,0.00e+00,0,36.265966,36.265966,0.00e+00,PASS
+arx,test_multisine,21688,0.00e+00,0,50.601272,50.601272,0.00e+00,PASS
+arx,test_arrow_full,40474,0.00e+00,0,49.948982,49.948982,0.00e+00,PASS
+arx,test_arrow_noex,31999,0.00e+00,0,40.101867,40.101867,0.00e+00,PASS
+narx,test_multisine,21688,0.00e+00,0,51.795167,51.795167,0.00e+00,PASS
+narx,test_arrow_full,40474,0.00e+00,0,51.446134,51.446134,0.00e+00,PASS
+narx,test_arrow_noex,31999,0.00e+00,0,42.176129,42.176129,0.00e+00,PASS

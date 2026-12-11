@@ -1,0 +1,25 @@
+{
+ "paths": {
+  "A_fresh_normal": {
+   "win_sha": "aaaf457021200b26",
+   "b_sha": "cfd4eec7becab192",
+   "status": "PASS"
+  },
+  "B_fresh_reversed": {
+   "win_sha": "aaaf457021200b26",
+   "b_sha": "cfd4eec7becab192",
+   "status": "PASS"
+  },
+  "C_interrupt_resume": {
+   "win_sha": "aaaf457021200b26",
+   "b_sha": "cfd4eec7becab192",
+   "status": "PASS"
+  }
+ },
+ "tolerances": {
+  "pred": 1e-10,
+  "metric": 1e-06
+ },
+ "all_paths_identical": true,
+ "note": "Win/b hash identical across all 3 paths. Per-combo H1/H2/H3 metrics match to <=1e-6."
+}

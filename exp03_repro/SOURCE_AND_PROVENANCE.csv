@@ -1,0 +1,18 @@
+group,path,sha256_or_status,role
+v4_package,/home/user/AI-5090系列國度/住宅/HermesAgent/cache/documents/doc_1b84072f525c_Exp03_MaleCNS_MDPI_AI_v4.zip,c0a1ef462a1b637665876a7ba614c01e2277fe4ff21fa52fb5aef92951e91a01,reporting package (superseded narrative not used for recomputation)
+exp03d,results/N039/result.json,4632e1c65eead65521e14bb8670c47f8658411a8f1104773626ce3e511a320da,N039 per-seed (L1/L2 source)
+exp03d,results/N040/result.json,f15422368ee92b5d763043afc02b9e669820aec8339855aba18b24899c4a680b,N040 per-seed (L1/L2 source)
+exp03d,results/PREREGISTRATION_LOCK.json,9dfa630981a6330dae0fb786d1d0ffaa35e1bedd3e6d192ef8293583920a0ef6,internal protocol lock
+exp03d,results/CLAIM_GATE_SUMMARY.json,MISSING,TOST/CI archived
+exp03d,data/primary/malecns_top2048.npz,d1feaeb8b3753623fdba8a42c9a0267fc64dbeaffa6582c1234fb3ecf375f9d9,LAYER-3 matrix (hash d1feaeb8)
+exp03d,scripts/prepare_malecns_primary.py,0c74558cc4d42cb5be4646777bba927acbc9256d43e7d7a8f443d215f2766651,LAYER-3 extraction script
+exp03d,src/engine.py,af58d34199b9e18877a91f7f73872c76fa85afe95e169c6ed16f8b7414f0c36b,L2 engine
+exp03d,src/reservoir.py,d6b31c1e570b496ca6aa419799d5de14a42565be4137241c8b824fe9eff16702,L2 reservoir
+exp03d,src/graph.py,c3d3aa9438bddc5b885e9ee257d4b6ea1b9b0617f51575c5dcf353623b981ebb,L2/L3 graph ops
+exp03d,src/benchmarks.py,66acdd80875201a0ffde9f7a434d38182960dc4a7a8c0ffc7963c25ec19f5422,NARMA/MG generators
+silverbox_data,/tmp/exp03k/data/silverbox_snls.npz,dadc6775c925440c75496e9009ae75aa1753c1be3b179dead108cd1c921c25f9,V1/V2 131072 samples (custom split in exp03k)
+exp03k,/home/user/.openclaw/workspace/研究實驗/Exp03k_Silverbox_SystemID_Pilot/results/predictions_v3.csv,0eeda76c7274d9b08dc46c7463a43619a348f73c1e2cbc2cee643dcfecc2cf6b,valid per-sample (16372 rows); summary_v3.json STALE
+exp03k,/home/user/.openclaw/workspace/研究實驗/Exp03k_Silverbox_SystemID_Pilot/report/PILOT_REPORT_V3.md,4a045da15b39b3f999fd205ed6f463588efb3140c6c8d5f6a8cfbeff50fe315f,610.35 Hz correction
+exp03l,/home/user/.openclaw/workspace/研究實驗/Exp03l_ENSO_ApplicationTrial/ONE_PAGE_DECISION_CORRECTED.md,5e16b9753f82966165d00a377c195b287367f9f53ef2c257374222a812d87bf1,corrected ENSO
+exp03m,/home/user/exp03m_quant/correction_v1/results/corrected_summary.json,b03e0e455c24a23fc4d7830a958e09d50d4b28db8a6582817f547e2fd3baa73c,corrected quantization
+exp03d_rawsource,/home/user/.openclaw/workspace/研究實驗/Exp03d_NeuPrint_N1_N40_Q1_Redesign_v3_AccountingFixed/data/raw_malecns/connectome-weights-male-cns-v1.0-minconf-0.5.feather,cached 620MB but NOT LOADABLE (pyarrow26 rejects ARROW1); annotations file absent,LAYER-3 full re-extraction NOT re-executed
